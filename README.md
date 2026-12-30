@@ -182,10 +182,11 @@ The site is ready for **GitHub Pages via GitHub Actions** (and works on any stat
 3. Push to `main` (or run the “Deploy to GitHub Pages” workflow manually). The workflow:
    - checks out with `persist-credentials: false`;
    - runs `node scripts/verify.mjs`;
-   - runs `actions/configure-pages`;
-   - stages only the public files (`index.html`, `404.html`, `robots.txt`, `site.webmanifest`, `.nojekyll`, `assets/`) into `_site/`;
-   - uploads the artifact and deploys with `actions/deploy-pages`.
+   - checks whether Pages is switched on for the repository — if it isn’t, the run stays green and skips deployment with a notice (so private repositories on the Free plan, which cannot serve Pages, never show a red build);
+   - otherwise runs `actions/configure-pages`, stages only the public files (`index.html`, `404.html`, `robots.txt`, `site.webmanifest`, `.nojekyll`, `assets/`) into `_site/`, uploads the artifact and deploys with `actions/deploy-pages`.
 4. Every action is pinned to a full commit SHA with its release tag in a comment. Dependabot opens a monthly PR when newer releases exist. Re-verify SHAs before merging.
+
+> **Private repositories:** GitHub Pages for a private repository needs GitHub Pro, Team or Enterprise. On the Free plan, either keep the repository private (the workflow still verifies every push) or make it public when you are ready to go live, enable Pages with Source = GitHub Actions, and re-run the workflow.
 
 All URLs are **relative**, so the site works at a user page (`https://user.github.io/`), a project page (`https://user.github.io/tsf-dxb/`) or a custom domain without changes. `404.html` detects deep 404 paths and repairs its own logo/home links.
 

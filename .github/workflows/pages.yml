@@ -21,6 +21,8 @@ jobs:
     permissions:
       contents: read
       pages: read
+    outputs:
+      pages: ${{ steps.pages.outputs.enabled }}
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -30,10 +32,30 @@ jobs:
       - name: Site self-check (copy parity, CSP, links, assets, fonts)
         run: node scripts/verify.mjs
 
+      # Pages cannot be enabled from a workflow token, and private repositories
+      # on the Free plan cannot serve Pages at all. Probe first so the check
+      # stays green while the repository is private, and the deployment starts
+      # by itself once Pages is switched on (Settings → Pages → GitHub Actions).
+      - name: Check whether GitHub Pages is enabled
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh api "repos/${GITHUB_REPOSITORY}/pages" >/dev/null 2>&1; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+            echo "GitHub Pages is enabled — building and deploying."
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=Pages not enabled::GitHub Pages is not enabled for this repository yet, so deployment was skipped. Enable Pages with Source = GitHub Actions (private repositories need GitHub Pro, Team or Enterprise; otherwise make the repository public first)."
+          fi
+
       - name: Setup Pages
+        if: steps.pages.outputs.enabled == 'true'
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
       - name: Stage static site
+        if: steps.pages.outputs.enabled == 'true'
         run: |
           set -euo pipefail
           mkdir -p _site
@@ -42,6 +64,7 @@ jobs:
           du -sh _site
 
       - name: Upload Pages artifact
+        if: steps.pages.outputs.enabled == 'true'
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
@@ -49,6 +72,7 @@ jobs:
   deploy:
     name: Deploy
     needs: build
+    if: needs.build.outputs.pages == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write

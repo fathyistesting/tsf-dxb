@@ -77,7 +77,7 @@ Cross-Origin-Opener-Policy: same-origin
   - `actions/configure-pages` `45bfe0192ca1faeb007ade9deae92b16b8254a0d` (v6.0.0)
   - `actions/upload-pages-artifact` `184611a949513b20f61dfa428290541c8711cfdf` (v5.0.1)
   - `actions/deploy-pages` `368f82528645a54fb793d4d04e342629a3f51346` (v5.0.1)
-- Workflow defaults: `permissions: contents: read`; write/OIDC permissions are scoped only to the `deploy` job; `persist-credentials: false` on checkout; no secrets or repository tokens are exposed to build steps; `_site/` is assembled from an explicit allow-list (`index.html`, `404.html`, `robots.txt`, `site.webmanifest`, `.nojekyll`, `assets/`) so nothing stray (like `scripts/` or docs) is published.
+- Workflow defaults: `permissions: contents: read`; write/OIDC permissions are scoped only to the `deploy` job; `persist-credentials: false` on checkout; no secrets or repository tokens are exposed to build steps; `_site/` is assembled from an explicit allow-list (`index.html`, `404.html`, `robots.txt`, `site.webmanifest`, `.nojekyll`, `assets/`) so nothing stray (like `scripts/` or docs) is published. The workflow probes whether Pages is enabled before uploading anything, so it never publishes while the repository is private (and never fails just because Pages is off).
 - Dependabot (`.github/dependabot.yml`) checks for newer action releases monthly. Treat every bump as a code change: read the diff, confirm the SHA via `git ls-remote https://github.com/<owner>/<repo>.git refs/tags/<tag>`, and let `scripts/verify.mjs` pass before merging.
 - No untrusted browsers extensions, skills, plugins or scripts are part of this repository or its build. Nothing from the old/compromised repository is executed, imported, copied or referenced.
 
