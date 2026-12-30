@@ -83,8 +83,11 @@ tsf-dxb/
 │   ├── images/                 # hero-dawn.svg, story-poster.svg, community-morning.svg,
 │   │                           # cta-panorama.svg, grain.png, og-cover.jpg
 │   └── logo/                   # TSF DXB logo: 320px, apple-touch-icon 180px, favicon 64px
-├── scripts/verify.mjs          # Dependency-free integrity check (also run in CI)
+├── scripts/
+│   ├── verify.mjs              # Dependency-free integrity check (also run in CI)
+│   └── qa/                     # Optional CDP browser QA: interactions, contrast, screenshots, OG frame
 ├── docs/
+│   ├── continuation.md         # Live handoff + work log: read this first when picking the project up
 │   ├── content-audit.md        # What came from the old site vs. what is new; copy parity
 │   └── design-notes.md         # Art direction, tokens, motion, RTL and accessibility notes
 ├── .github/
