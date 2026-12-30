@@ -1,8 +1,10 @@
 # TSF DXB — Team Supboard Forever
 
-The new home of **Dubai’s free sunrise paddle & kayak community**. A hand-built, bilingual (English / العربية), zero-dependency static website with an original editorial “dawn dispatch” look: a paddler raising a paddle to the first light over Al Mamzar, screen-print posters, a hand-drawn illustrated map, and just enough motion to feel like the water is breathing.
+The new home of **Dubai’s free sunrise paddle & kayak brotherhood** at Sadaf Beach, Al Mamzar. A hand-built, bilingual (English / العربية), zero-dependency static website with an original editorial “dawn dispatch” look: a paddler on the first light over Al Mamzar, screen-print posters, an illustrated map built on real OpenStreetMap geography, and just enough motion to feel like the water is breathing.
 
-> **Find your tribe on the water.**
+> **Rooted in faith, risen from the sea.**
+> Muslim first. Arab to the core. Nobody here is a guest.
+> A brotherhood wide enough for everyone — many of our members are not Muslim, and some are not Arab.
 > Every Saturday & Sunday, 6:00 AM (arrive by 5:45 AM) · Sadaf Beach, Beach 4 · Al Mamzar Beach Park, Dubai.
 
 ---
@@ -14,7 +16,8 @@ The previous site and repository were compromised, so nothing from them is loade
 | | |
 |---|---|
 | **Stack** | Hand-written HTML, CSS and vanilla JS. No framework, no bundler, no `node_modules`, no runtime dependencies. |
-| **Weight** | ~775 KB for the whole published site (fonts, logo, illustrations, 404 and social image included) — no framework, no polyfills, six self-hosted WOFF2 files, four original SVG illustrations. |
+| **Weight** | ~1 MB for the whole published site (fonts, logo, illustrations, 404 and social image included) — no framework, no polyfills, six self-hosted WOFF2 files, four original SVG scenes plus a tiling khatam pattern. |
+| **Identity** | Proudly Muslim first, then Arab — Fajr-to-sunrise rhythm, gratitude, brotherhood and generosity; Gulf pearl-diving, dhows, gahwa and dates, sadu, poetry — and explicitly welcoming: many members are not Muslim or not Arab, and they are family from the first morning. |
 | **Bilingual** | Full English + Arabic, with proper `dir="rtl"`, Arabic typography (no faux italics), mirrored hero/CTA art, hand-tuned RTL map labels and bidi-safe numbers, phones and handles. |
 | **Resilient** | Progressive enhancement throughout. Without JavaScript the page still reads in English, shows every section and links out to WhatsApp/Maps/Instagram; only the live countdown, language switch, motion toggle, toasts and modal menu need JS. |
 | **Private by default** | Zero cookies, zero analytics, zero third-party scripts, iframes, pixels or web-font CDNs. Only `localStorage` keys: `tsf-dxb-lang` and `tsf-dxb-motion-paused`. |
@@ -24,14 +27,15 @@ The previous site and repository were compromised, so nothing from them is loade
 
 ## What’s on the page
 
-1. **Hero — “Find your tribe on the water.”** An animated, hand-authored sunrise scene (inline SVG: sun, glow, paddler, reflection, glitter, ripples), the next-paddle dock with a live countdown to 6:00 AM Dubai time, an *Add to calendar* button and a motion toggle.
-2. **Story — “Dubai runs fast. The water doesn’t.”** Why TSF DXB exists, three short chapters, a pull-quote, a screen-print poster with a coral sun stamp, and the three big numbers: `50+` paddle buddies, `2` mornings every weekend, `AED 0` always.
-3. **Morning — “A TSF morning, hour by hour.”** 5:45 arrival → 6:00 push-off → 7:00 coffee on the sand → occasional BBQs and sunsets, beside an illustrated poster of three friends and their boards.
-4. **Weekends — “Same water. Same time. Every weekend.”** The schedule card (Saturday + Sunday, 6:00 AM, Sadaf Beach, arrival note, RSVP + calendar), four program cards (Weekend Sunrise Paddle, Kayak Explore, Community Float, monthly Big Community Meetup), typical 6 AM conditions (clearly labelled *not a live forecast*) and a “no board, no problem” card.
-5. **Find us — “The fun starts at first light.”** A full illustrated SVG map (water, beach, park, lagoon, roads, parking, car entrance, walking path, pin), Google Maps and copy-coordinates actions, and the four practical details (address, parking, meeting point, pro tip).
-6. **Rules — “Three rules. No fine print.”** Respect the ocean · Look out for each other · Good vibes only, with “paddle smart” side notes and a closing quote.
-7. **Join — “Ready to paddle with us this weekend?”** Panoramic dawn scene, WhatsApp CTA, calendar button and the place/time line.
-8. **Footer** — explore links, WhatsApp/Instagram/address, good-to-know, back to top. Plus a bilingual **404 page** (`404.html`) that finds its way home at any path depth.
+1. **Hero — “Rooted in faith, risen from the sea.”** An animated, hand-authored sunrise scene (inline SVG: sun rising through the skyline of dome and minarets, a paddler in thobe and ghutra on a coral board, dhows, khatam rosettes, glitter and ripples), the next-paddle dock with a live countdown to 6:00 AM Dubai time, an *Add to calendar* button and a motion toggle.
+2. **Roots — “Muslim first. Arab to the core.”** The identity section: three pillars (Faith · Arab heritage · Brotherhood), an *open door* band — “Nobody here is a guest.” — and the club motto in Arabic «بالإيمان نبحر، وبالكرم نرسي، وبالأخوّة نبقى.» over a khatam star pattern.
+3. **Story — “Dubai runs fast. The water doesn’t.”** Why TSF DXB exists, three short chapters, a pull-quote, a screen-print poster of an open oyster shell cradling a pearl before a coral sun, and the three big numbers: `50+` paddle buddies, `2` mornings every weekend, `AED 0` always.
+4. **Morning — “A TSF morning, hour by hour.”** 5:45 arrival → 6:00 push-off → 7:00 gahwa and dates on the sand → occasional BBQs and sunsets, beside an illustrated poster of a dallah, three finjan cups and a dish of dates on a sadu-patterned cloth, with boards planted behind.
+5. **Weekends — “Same water. Same time. Every weekend.”** The schedule card (Saturday + Sunday, 6:00 AM, Sadaf Beach, arrival note, RSVP + calendar), four program cards (Weekend Sunrise Paddle, Kayak Explore, Community Float, monthly Big Community Meetup), typical 6 AM conditions (clearly labelled *not a live forecast*) and a “no board, no problem” card.
+6. **Find us — “The fun starts at first light.”** A full illustrated SVG map built from real OpenStreetMap geometry (east-facing Sadaf Beach, the park peninsula, Al Khan lagoon, Arabian Gulf, roads, parking, car entrance, dashed walking route, pin at the true coordinates), Google Maps and copy-coordinates actions, and the four practical details (address, parking, meeting point, pro tip).
+7. **Rules — “Three rules. No fine print.”** Respect the ocean · Look out for each other · Good vibes only, with “paddle smart” side notes and a closing quote.
+8. **Join — “Ready to paddle with us this weekend?”** Panoramic dawn scene (mosque skyline, dhows and seven paddlers), WhatsApp CTA, calendar button and the place/time line.
+9. **Footer** — explore links, WhatsApp/Instagram/address, good-to-know, back to top. Plus a bilingual **404 page** (`404.html`) that finds its way home at any path depth.
 
 ### Little things worth noticing
 
@@ -49,7 +53,7 @@ The previous site and repository were compromised, so nothing from them is loade
 
 | Fact | Value |
 |---|---|
-| Who | TSF DXB — Team Supboard Forever, a free, passion-driven SUP & kayak community |
+| Who | TSF DXB — Team Supboard Forever, a free, passion-driven SUP & kayak club; Muslim first, Arab to the core, open to all |
 | When | Every **Saturday & Sunday**, paddle at **6:00 AM** — arrive by **5:45 AM** |
 | Where | **Sadaf Beach, Beach 4, Al Mamzar Beach Park, Dubai** — enter via the car entrance, not the main gate |
 | Parking | Inside the park, small entry fee |
@@ -58,7 +62,7 @@ The previous site and repository were compromised, so nothing from them is loade
 | WhatsApp | [+971 56 943 1688](https://wa.me/971569431688) |
 | Instagram | [@tsf_dxb](https://www.instagram.com/tsf_dxb/) |
 | Typical 6 AM | 8–14 km/h breeze, calm/glassy water, 26–32 °C — *typical, not a live forecast* |
-| Cost / joining | No membership, no fees, no booking. Boards & kayaks provided. 50+ members. |
+| Cost / joining | No membership, no fees, no booking. Club-owned boards & kayaks provided. 50+ members. |
 | Rules | Respect the ocean · Look out for each other · Good vibes only |
 
 These values are asserted by `scripts/verify.mjs` so they cannot silently drift.
@@ -81,10 +85,14 @@ tsf-dxb/
 │   ├── js/app.js               # Language, menu, scroll, reveal, motion, countdown, ICS, toast, copy
 │   ├── fonts/                  # 6 self-hosted WOFF2 + OFL licences + SHA256SUMS.txt
 │   ├── images/                 # hero-dawn.svg, story-poster.svg, community-morning.svg,
-│   │                           # cta-panorama.svg, grain.png, og-cover.jpg
+│   │                           # cta-panorama.svg, khatam-tile.svg, grain.png, og-cover.jpg
 │   └── logo/                   # TSF DXB logo: 320px, apple-touch-icon 180px, favicon 64px
 ├── scripts/
 │   ├── verify.mjs              # Dependency-free integrity check (also run in CI)
+│   ├── inline-hero.mjs         # Injects assets/images/hero-dawn.svg into index.html (--check)
+│   ├── map/
+│   │   ├── build-map.mjs       # Projection + SVG builder for the real-geography map (--check, --preview)
+│   │   └── geo.json            # Trimmed OpenStreetMap geometry + POIs (© OpenStreetMap contributors, ODbL)
 │   └── qa/                     # Optional CDP browser QA: interactions, contrast, screenshots, OG frame
 ├── docs/
 │   ├── continuation.md         # Live handoff + work log: read this first when picking the project up
@@ -131,6 +139,8 @@ The check fails the build if:
 - an internal anchor, `<use>` symbol, local asset, manifest icon or CSS `url()` reference is broken;
 - a font checksum in `assets/fonts/SHA256SUMS.txt` no longer matches;
 - a club fact (coordinates, WhatsApp, Instagram, times, place, assets) is missing, or a companion file / font / image is absent;
+- identity copy or the key welcome line (“Nobody here is a guest.”) goes missing, or stale wording about club boards being lent out / the old tagline returns to a shipped file;
+- the inline hero SVG or the inline map drifts out of sync with its generator (`node scripts/inline-hero.mjs --check`, `node scripts/map/build-map.mjs --check`), or the map loses its OpenStreetMap attribution;
 - `package.json` ever grows a dependency.
 
 ---
@@ -143,6 +153,7 @@ The check fails the build if:
 - ARIA labels: `data-en-aria-label` / `data-ar-aria-label`. Image alts: `data-en-alt` / `data-ar-alt`.
 - JS-generated strings (page title, meta description, countdown units, toasts, calendar title/description/alarm) live in the `STRINGS` dictionary at the top of `assets/js/app.js`.
 - The HTML is authored **mobile-first in English** and switched at runtime by `applyLanguage()` in `app.js`.
+- **Voice:** proud Muslim first, then Arab; warm, dignified, never tokenistic. The welcome is part of the hospitality, not a disclaimer — keep “Nobody here is a guest.” and the open-door paragraphs when editing, and never claim non-Muslim members are Muslim or invent numbers about them.
 - Arabic typography: `.italic` display accents are disabled under `html[lang="ar"]`; display/heading elements fall back to the Alexandria stack; letter-spacing is reset. When adding new text, check both directions — see [docs/design-notes.md](docs/design-notes.md).
 
 ### Schedule, countdown & calendar
@@ -168,10 +179,13 @@ All colours, fonts, shadows, radii, easing and layout sizes are CSS custom prope
 | `--marigold` | `#FFCB7C` | Sunrise light, primary CTA |
 | `--red` | `#C92B2B` | Small accents only |
 
-### Art & icons
+### Art, icons & map
 
-- Illustrations are original SVG files in `assets/images/` and inline SVG in `index.html`. `hero-dawn.svg` is the source drawing for the inline hero scene.
-- All UI icons come from one inline `<symbol>` sprite at the top of `<body>` (`#i-whatsapp`, `#i-arrow-right`, …). Reference them with `<svg class="icon" aria-hidden="true"><use href="#i-name"/></svg>`.
+- Illustrations are original SVG files in `assets/images/` and inline SVG in `index.html`.
+  - `assets/images/hero-dawn.svg` is the **source of truth** for the hero scene. Edit it, then run `node scripts/inline-hero.mjs` to re-inline it between `<!-- HERO-ART:START -->` and `<!-- HERO-ART:END -->` (never hand-edit the inline copy; `--check` verifies sync).
+  - `story-poster.svg`, `community-morning.svg` and `cta-panorama.svg` are referenced as `<img>`/CSS art; `khatam-tile.svg` is the repeating 8-point star lattice behind the Roots section.
+  - The illustrated map is generated: `scripts/map/geo.json` → `node scripts/map/build-map.mjs` injects the SVG between `<!-- MAP:START -->` and `<!-- MAP:END -->`; `--check` verifies sync and `--preview=out.svg` writes a standalone file. Never hand-edit map geometry. Geography is never mirrored in RTL — labels re-anchor instead.
+- All UI icons come from one inline `<symbol>` sprite at the top of `<body>` (`#i-whatsapp`, `#i-arrow-right`, `#i-crescent`, `#i-shell`, `#i-khatam`, …). Reference them with `<svg class="icon" aria-hidden="true"><use href="#i-name"/></svg>`.
 - `og-cover.jpg` (1200×630) is a frame of the live hero at 1200×630 with the motion toggle and dock hidden. Re-shoot it if the hero changes.
 
 ---
@@ -207,7 +221,7 @@ Netlify, Cloudflare Pages, Vercel, S3 + CloudFront, nginx — upload the reposit
 - Full keyboard support: native `<dialog>` menu, buttons for language, motion, copy and calendar, no keyboard traps.
 - `prefers-reduced-motion: reduce` disables ambient SVG motion, marquee, entrances and smooth scrolling; the in-page motion toggle offers the same without changing OS settings.
 - Colour contrast was chosen for AA on both dark and paper surfaces; the palette is tested at 390 px, 768 px, 1024 px, 1200 px and 1440 px widths.
-- Self-hosted fonts with `font-display: swap`, preload for the two primary Latin faces, inline SVG art (no image requests for the hero, story poster, panorama), `width`/`height` on the one raster-free `<img>` illustration, lazy-loading below the fold, and zero render-blocking scripts (`boot.js` is tiny, `app.js` is deferred).
+- Self-hosted fonts with `font-display: swap`, preload for the two primary Latin faces, inline SVG art (no image requests for the hero, map or icon sprite), `width`/`height` on raster-free `<img>` illustrations, lazy-loading below the fold, and zero render-blocking scripts (`boot.js` is tiny, `app.js` is deferred).
 
 ## Browser support
 
@@ -216,7 +230,8 @@ Evergreen Chrome, Edge, Firefox and Safari (desktop + iOS/Android). Uses `:has()
 ## Content, assets & credits
 
 - **Logo** — TSF DXB club mark (the only asset reused from the old site), re-encoded to `assets/logo/tsf-dxb-logo.png` (320 px), `apple-touch-icon.png` (180 px) and `favicon.png` (64 px).
-- **Illustrations** — originally authored SVG scenes for this rebuild: `hero-dawn.svg`, `story-poster.svg`, `community-morning.svg`, `cta-panorama.svg`, plus the inline illustrated map and icon sprite. *(Automated image generation was unavailable at build time; these were drawn by hand instead — which also keeps them tiny, sharp and CSP-friendly.)*
+- **Illustrations** — originally authored SVG scenes for this rebuild: `hero-dawn.svg`, `story-poster.svg`, `community-morning.svg`, `cta-panorama.svg`, `khatam-tile.svg`, plus the inline illustrated map and icon sprite. *(Automated image generation was unavailable at build time; these were drawn by hand instead — which also keeps them tiny, sharp and CSP-friendly.)*
+- **Map data** — © OpenStreetMap contributors, available under the Open Database License (ODbL). Only derived, trimmed geometry lives in `scripts/map/geo.json`.
 - **Typefaces** — self-hosted via Fontsource WOFF2 builds, licences in `assets/fonts/OFL-*.txt`:
   - **Fraunces** 6.0.2 (normal + italic) — display serif
   - **Instrument Sans** 6.0.0 (normal + italic) — UI/body

@@ -4,20 +4,21 @@
 
 ---
 
-## 1. Current state (baseline before the “Muslim & Arab identity + art/map overhaul” task)
+## 1. Current state (after the “Muslim & Arab identity + art/map overhaul” task, 2026-12-30)
 
 | | |
 |---|---|
 | Repo | `https://github.com/fathyistesting/tsf-dxb` (**private**, default branch `main`) |
 | Local folder | `/Users/home/Developer/tsf-dxb` |
 | GitHub CLI | logged in as `fathyistesting` (scopes `repo`, `workflow`); other stored accounts are invalid/timeout — ignore them |
-| Latest commit at handoff | `5ac92ca` — *ci: skip Pages deploy cleanly until Pages is enabled* |
+| Latest commit | `git log -1` — identity/art/map overhaul on top of `08ee79f` (baseline verified commits: `7bb7b78`, `5ac92ca`, `be72621`, `08ee79f`) |
 | Hosting | Not deployed. Private repo on GitHub **Free** plan → Pages not available until repo is public or plan upgraded. Workflow probes Pages and skips deploy green until then. |
 | Local preview | `python3 -m http.server 4173 --bind 127.0.0.1` from the repo root → http://127.0.0.1:4173/ (headless Chrome CDP on port 9333, profile `$TMP/chrome-cdp`) |
 | Stack | Hand-written HTML/CSS/vanilla JS, **zero dependencies**, no build step. `package.json` only has convenience scripts. |
 | Fonts | Self-hosted WOFF2 (Fraunces 6.0.2, Instrument Sans 6.0.0, Alexandria 6.0.1) with OFL licences + `assets/fonts/SHA256SUMS.txt` (verifier checks hashes) |
 | Only reused old asset | TSF DXB club logo (`assets/logo/*.png`, re-encoded 320/180/64). Nothing else from the old/compromised repo. |
-| Facts (do not drift) | Every Sat & Sun **6:00 AM**, arrive **5:45 AM**; **Sadaf Beach, Beach 4, Al Mamzar Beach Park, Dubai**, via car entrance; coords `25.318781, 55.35075`; WhatsApp `+971 56 943 1688` / `wa.me/971569431688`; Instagram `@tsf_dxb`; typical 6 AM 8–14 km/h, calm, 26–32 °C (not a live forecast); 50+ members; boards & kayaks provided; no fees / no membership / no booking; four gatherings (Sunrise Paddle, Kayak Explore, Community Float, Big Community Meetup) + BBQs/sunsets; three rules. |
+| Facts (do not drift) | Every Sat & Sun **6:00 AM**, arrive **5:45 AM**; **Sadaf Beach, Beach 4, Al Mamzar Beach Park, Dubai**, via car entrance; coords `25.318781, 55.35075`; WhatsApp `+971 56 943 1688` / `wa.me/971569431688`; Instagram `@tsf_dxb`; typical 6 AM 8–14 km/h, calm, 26–32 °C (not a live forecast); 50+ members; **club-owned** boards & kayaks provided (never “borrowed”); no fees / no membership / no booking; four gatherings (Sunrise Paddle, Kayak Explore, Community Float, Big Community Meetup) + BBQs/sunsets; three rules. |
+| Identity (do not dilute) | Proud Muslim first, then Arab: “Rooted in faith, risen from the sea.”, Roots section “Muslim first. Arab to the core.”, Arabic creed «بالإيمان نبحر، وبالكرم نرسي، وبالأخوّة نبقى.», khatam stars, crescent, mosque skyline, dhows, oyster shell & pearl, dallah/finjan/sadu. **And explicitly welcoming:** “Nobody here is a guest.”; many members are not Muslim / not Arab and are family from the first morning; good manners = the door stays open. Keep both halves together — welcome is hospitality, not dilution. |
 | Design concept (baseline) | “Dawn Dispatch” editorial screen-print travel journal. Ink `#071C24`, teal `#0E4B4F`, sea `#187B78`, foam `#9BD4C8`, sand `#F2E5D1`, paper `#F8F1E6`, coral `#FF6B45`, coral-deep `#B53812`, marigold `#FFCB7C`, red `#C92B2B`. |
 | Bilingual | Inline `data-en` / `data-ar` (+ `-aria-label`, `-alt` twins; initial text = `data-en`), JS `applyLanguage()` in `app.js`, `localStorage` keys `tsf-dxb-lang`, `tsf-dxb-motion-paused`. Boot script applies lang/dir before paint. |
 | Security | Strict CSP meta on `index.html` (no inline style/scripts; only inline `application/ld+json`), zero third-party requests, external links `rel="noopener noreferrer"`, workflow actions pinned to commit SHAs, Dependabot monthly. |
@@ -50,13 +51,15 @@ Headless Chrome for the QA scripts (start once):
 
 | File | Notes |
 |---|---|
-| `index.html` (~1022 lines) | Whole page. Order: head/meta/JSON-LD → inline `<style>`? **No** → body: icon sprite (`<symbol id="i-*">`) → mobile `<dialog id="mobile-menu">` → header → `main` (`#hero`, ticker, `#story`, `#morning`, `#weekends`, `#find-us`, `#rules`, `#join`) → footer → toast → scripts `boot.js`, `app.js` (defer). Inline hero SVG lives inside `#hero .hero__art`; inline map SVG lives inside `#find-us .map-card`. |
-| `assets/css/styles.css` (~3660 lines) | Tokens at top (`:root`), reset, shared type (`.kicker`, `.section-head`), then section blocks in page order, then `html[lang="ar"]` / `html[dir="rtl"]` blocks, then media queries. `html.motion-paused` & `prefers-reduced-motion` pause `.ambient`. |
+| `index.html` (~1273 lines) | Whole page. Order: head/meta/JSON-LD → body: icon sprite (`<symbol id="i-*">`, incl. `i-crescent`, `i-shell`, `i-khatam`) → mobile `<dialog id="mobile-menu">` → header → `main` (`#top` hero, ticker, `#roots`, `#story`, `#morning`, `#weekends`, `#find-us`, `#rules`, `#join`) → footer → toast → scripts `boot.js`, `app.js` (defer). Inline hero SVG sits between `<!-- HERO-ART:START/END -->` inside `#hero .hero__art`; inline map SVG sits between `<!-- MAP:START/END -->` inside `#find-us .map-card`. Never hand-edit either generated block. |
+| `assets/css/styles.css` (~4068 lines) | Tokens at top (`:root`), reset, shared type (`.kicker`, `.section-head`), then section blocks in page order, then `html[lang="ar"]` / `html[dir="rtl"]` blocks, then media queries. `html.motion-paused` & `prefers-reduced-motion` pause `.ambient`. |
 | `assets/js/boot.js` | Adds `.js`, restores language/motion from `localStorage` before paint. |
-| `assets/js/app.js` (~568 lines) | `STRINGS` (en/ar meta + JS strings + calendar strings), `applyLanguage`, ICS builder (`foldLine`, `utf8Length`, `buildIcs`, `getNextPaddle` with `DUBAI_OFFSET_MS = 4*60*60*1000`), motion toggle, dialog menu, countdown, copy coords, toast, scroll/reveal observers. No `innerHTML`. |
-| `assets/images/` | `hero-dawn.svg` (source drawing of inline hero), `story-poster.svg`, `community-morning.svg`, `cta-panorama.svg`, `grain.png`, `og-cover.jpg` (1200×630). |
+| `assets/js/app.js` (~568 lines; `STRINGS` carry the new titles/descriptions) | `STRINGS` (en/ar meta + JS strings + calendar strings), `applyLanguage`, ICS builder (`foldLine`, `utf8Length`, `buildIcs`, `getNextPaddle` with `DUBAI_OFFSET_MS = 4*60*60*1000`), motion toggle, dialog menu, countdown, copy coords, toast, scroll/reveal observers. No `innerHTML`. |
+| `assets/images/` | `hero-dawn.svg` (source of truth for the inline hero), `story-poster.svg`, `community-morning.svg`, `cta-panorama.svg`, `khatam-tile.svg` (120×120 seamless 8-point star tile used by `.roots__pattern`), `grain.png`, `og-cover.jpg` (1200×630). |
+| `scripts/inline-hero.mjs` | Inlines `assets/images/hero-dawn.svg` into `index.html` (keeps `<title>`/`<desc>`/`role` out, adds `class="hero__svg"`); `--check` verifies sync. |
+| `scripts/map/` | `build-map.mjs` (real OSM projection + illustrated SVG, `--check`, `--preview=out.svg`) and `geo.json` (trimmed OSM geometry + POIs, © OpenStreetMap contributors ODbL). |
 | `assets/logo/` | `tsf-dxb-logo.png` (320), `apple-touch-icon.png` (180), `favicon.png` (64). |
-| `scripts/verify.mjs` | Guardrail check: bilingual pair parity, initial text === `data-en`, no inline styles/handlers/scripts, CSP directives, external link rel/HTTPS, anchors/ids, assets exist, font SHA-256, club facts present, app.js constants, companion files, zero deps. **Update its `required` list when facts/assets change.** |
+| `scripts/verify.mjs` | Guardrail check: bilingual pair parity, initial text === `data-en`, no inline styles/handlers/scripts, CSP directives, external link rel/HTTPS, anchors/ids, assets exist, font SHA-256, club facts + identity/welcome copy + map attribution present, forbidden stale wording (`borrow`/`two boards`/old tagline) absent from shipped files, hero & map `--check` sync, app.js constants, companion files, zero deps. **Update its `required` list when facts/assets change.** |
 | `404.html` | Self-contained bilingual 404 (own inline style/script + own CSP). |
 | `.github/workflows/pages.yml` | checkout → verify → probe Pages API (`pages: read`) → if enabled: configure-pages → stage `_site/` allow-list → upload artifact; deploy job needs Pages enabled. Actions pinned by SHA. |
 
@@ -108,38 +111,38 @@ Headless Chrome for the QA scripts (start once):
 ### Phase 1 — Research & diagnosis
 - [x] Check if image generation works now (one attempt). **Result: still fails — “balance is empty” (OpenCode API billing). Do not retry; hand-author SVG.**
 - [x] Study real geography of Al Mamzar Beach Park (OSM tiles/Overpass; web references) around `25.318781, 55.35075`; identify Sadaf Beach, Beach 4, lagoon, car entrance, parking, roads, borders (see §5b)
-- [ ] Create map projection script (lat/lon → SVG coords) so the new map is geographically faithful (generator `scripts/map/build-map.mjs`, data in `scripts/map/`)
+- [x] Create map projection script (lat/lon → SVG coords) so the new map is geographically faithful (generator `scripts/map/build-map.mjs`, data in `scripts/map/`)
 - [x] Audit every copy mention of boards identity/heritage to edit
 
 ### Phase 2 — Identity & copy (EN + AR)
-- [ ] Remove “borrowed boards”; add verifier rule `no "borrow"` in `index.html` + `app.js`
-- [ ] Rework hero: headline/kicker/lead/whisper to lead with faith + Arab pride + strength (keep conversion clarity, WhatsApp CTA, countdown dock)
-- [ ] Add a dedicated **identity section** (“Our roots” / “من نحن”): pearl-diving & seafaring heritage of the Gulf (Sadaf = shell), Fajr-to-sunrise rhythm, values (brotherhood, generosity, hospitality, gratitude), Arabic poetic line(s) + English rendering
-- [ ] Weave identity through existing sections (story chapters, morning timeline, schedule, rules, closing) without losing any club facts
-- [ ] Update `STRINGS` JS strings (title, meta, OG, calendar, toasts) to match; update JSON-LD description, manifest
-- [ ] Make Arabic ordering/authorship feel primary (e.g., language switch, brand tagline, typographic accents) without breaking persistence keys
-- [ ] Add Islamic/Arab visual motifs: 8-fold geometric star pattern (SVG), crescent + dawn, Arabic calligraphy-style display accents
-- [ ] Update `docs/content-audit.md` glossary + copy table; `docs/design-notes.md`
+- [x] Remove “borrowed boards”; add verifier rule `no "borrow"` in `index.html` + `app.js` + 404/manifest/README
+- [x] Rework hero: headline/kicker/lead/whisper to lead with faith + Arab pride + strength (keep conversion clarity, WhatsApp CTA, countdown dock)
+- [x] Add a dedicated **identity section** `#roots` (“Muslim first. Arab to the core.”): three pillars (Faith · Arab heritage · Brotherhood), open-door band, Arabic creed + English rendering
+- [x] Weave identity through existing sections (story chapters, morning timeline, schedule, rules, closing) without losing any club facts
+- [x] Update `STRINGS` JS strings (title, meta, OG, calendar, toasts) to match; update JSON-LD description, manifest
+- [x] Keep Arabic first-class (original MSA with warmth, no literal translation, Arabic creed as centrepiece, RTL map label re-anchoring) without breaking persistence keys
+- [x] Add Islamic/Arab visual motifs: khatam-star tile, crescent + dawn, mosque skyline, dhows, shell/pearl, dallah/finjan, sadu cloth
+- [x] Update `docs/content-audit.md` glossary + copy table; `docs/design-notes.md`; `README.md`
 
 ### Phase 3 — Art overhaul
-- [ ] Decide path: AI-generated raster (if tool works) vs hand-authored SVG (premium craft)
-- [ ] New hero scene (the man doing a great thing: strength, dignity, dawn, mosque skyline + Dubai, dhow/pearl motifs); update `hero-dawn.svg` + inline hero SVG in `index.html`; `og-cover.jpg`
-- [ ] Redo `story-poster.svg`, `community-morning.svg`, `cta-panorama.svg` — fix anatomy/composition/readability issues; consistent screen-print aesthetic
-- [ ] Arabic/RTL variants or mirroring decisions; verify at 390 px and 1440 px
-- [ ] Permission/credit note for any generated imagery (self-hosted, optimised)
+- [x] Decide path: image gen unavailable (empty balance) → hand-authored SVG (generators kept outside repo in `$TMP/work/`)
+- [x] New hero scene (paddler in thobe/ghutra on coral board, sun rising through mosque/majlis skyline, dhows, khatam rosettes); `hero-dawn.svg` → `inline-hero.mjs` → `index.html`; `og-cover.jpg` re-shot
+- [x] Redo `story-poster.svg` (shell & pearl poster), `community-morning.svg` (dallah/finjan/dates/sadu still life), `cta-panorama.svg` (mosque skyline + 7 paddlers) — screen-print consistency
+- [x] RTL decisions: hero/CTA mirror, map never mirrors (labels re-anchor); verified EN/AR at 390 and 1440 px
+- [x] All art original and self-hosted; generation failure + OSM attribution documented in README/docs
 
 ### Phase 4 — Accurate illustrated map
-- [ ] Build SVG map from real OSM geometry (coast, park, beaches, lagoon, roads, car entrance, parking, paths), styled to match site
-- [ ] Pin at true `25.318781, 55.35075`; labels: Sadaf Beach, Beach 4, Al Mamzar Beach Park, car entrance, parking, to Sharjah, Arabian Gulf; EN + AR with RTL label anchors
-- [ ] Keep Google Maps + copy-coordinates actions; update caption (“illustrated, not to scale” → accurate-to-geography note)
-- [ ] Mobile + desktop + AR overlap tests
+- [x] Build SVG map from real OSM geometry (coast, park, beaches, lagoon, roads, car entrance, parking, paths), styled to match site
+- [x] Pin at true `25.318781, 55.35075`; labels: Sadaf Beach, Beach 4, Al Mamzar Beach Park, car entrance, parking, Sharjah, Arabian Gulf; EN + AR with RTL label anchors (+ compass, scale bar, walking route)
+- [x] Keep Google Maps + copy-coordinates actions; caption now “True to real geography · Map data © OpenStreetMap contributors” / AR twin
+- [x] Mobile + desktop + AR overlap tests
 
 ### Phase 5 — QA, docs, push
-- [ ] `verify.mjs` extended (borrow rule, new assets, maybe pattern/facts), passing
-- [ ] interactions (update copy assertions), contrast = 0, CSP = 0 violations, overflow none, mobile menu fine
-- [ ] Screenshot review EN/AR desktop + mobile for every section
-- [ ] Update README/design-notes/content-audit/continuation; commit + push
-- [ ] Final report to user (repo private, nothing deployed)
+- [x] `verify.mjs` extended (forbidden wording, identity/welcome copy, map attribution, hero/map `--check` sync, new assets), passing
+- [x] interactions (copy assertions updated), contrast = 0, CSP = 0 violations, overflow none, mobile menu fine
+- [x] Screenshot review EN/AR desktop + mobile for every section (hero, roots, story, morning, map, join, 404, OG card)
+- [x] Update README/design-notes/content-audit/continuation; commit + push
+- [x] Final report to user (repo private, nothing deployed)
 
 ---
 
@@ -168,7 +171,31 @@ Raw reference extract lives outside the repo in `$TMP/mapref/` (`geom.json`, `ga
 
 **Map design intent**: illustrated but true-to-geography — east-facing Sadaf Beach with the pin at the waterline, real park/beach/lagoon/roads/parking shapes, marked car entrance + parking + a short dashed walking route to the pin, compass pointing up (north is up; no RTL mirroring of geography), labels EN/AR, caption “Map data © OpenStreetMap contributors”, plus the existing Google Maps + copy-coordinates actions.
 
+## 5c. Follow-up request — welcoming non-Muslim members (2026-12-30, same day)
+
+> “we have many members non muslims at the team , how can we edit the website to not to feel bad for them but at the same time show them our good manners”
+
+**Approach — hospitality completes identity, it does not dilute it:**
+- Keep “Muslim first. Arab to the core.” and the three pillars intact. Add the Arabian/Islamic duty of *karam* (generosity) and *adab* (good manners) as the reason the door is wide open.
+- New **open-door band** in `#roots` (between pillars and creed): kicker “An open door”, heading **“Nobody here is a guest.”** (“ما أحدٌ عندنا بضيف.”), body: many brothers are not Muslim and many are not Arab; they carry boards, pour coffee and belong completely; faith taught good manners, and good manners mean the door stays open, the coffee stays poured and your seat is saved.
+- **Pillar 1 (Faith):** “Good character is the only status that counts — and good character always makes room for everyone.”
+- **Pillar 2 (Arab heritage):** “And the sea asks no one about faith or homeland — it carries whoever comes to it with respect.”
+- **Pillar 3 (Brotherhood):** “Many in our crew are not Muslim, and many are not Arab — nobody here asks where you came from or how you pray; you are one of us from the first morning.”
+- **Hero lead:** “…and a brotherhood wide enough for everyone… open to all.” **Whisper:** “Strong in faith. Open to all. At home on the sea.”
+- **Roots lead:** “…and both are why the door is wide open.”
+- **Rule 03:** “Every faith and every nationality shares the same fire and the same coffee.”
+- **CTA lead:** “…Muslim or not, Arab or not, there is a board here with your name on it.”
+- **Footer blurb + meta/OG/Twitter/JSON-LD/manifest/`app.js` STRINGS:** “…and a door wide open to everyone.”
+- **Arabic** written as original hospitality phrasing, not translationese: «مسلمون أولاً، وعربٌ يجري البحر في عروقنا — وأخوّةٌ تتّسع للجميع.» / «ما أحدٌ عندنا بضيف.» / «والبحر لا يسأل أحداً عن دينه ولا عن بلده — بل يحمل كلَّ من يقصده باحترام.» / «مسلماً كنت أو لا، عربياً أو لا، فلك عندنا لوحٌ يحمل اسمك.»
+- **Never:** invent member counts (“many” is deliberately qualitative), suggest non-Muslims must convert or pray, or add religious formulas the club didn’t author (only الحمد لله, already present). Verify guards now require the welcome lines alongside the identity lines.
+
 ## 6. Progress log (newest at the bottom)
 
 - **2026-12-30 (start of task)** — baseline tagged by commit `5ac92ca`; copied QA scripts into `scripts/qa/`; wrote this file. No site content changed yet.
 - **2026-12-30 (research)** — `tools.generate_image` retried once → still fails with empty balance; **decision: hand-author all new SVG art** (hero, story poster, community morning, CTA panorama, khatam pattern tile). Downloaded OSM tiles + Overpass geometry for Al Mamzar; findings recorded in §5b (beach is east-facing). Next: copy/identity rewrite, then art, then map generator.
+
+- **2026-12-30 (identity copy rewrite)** — `#roots` section + hero/ticker/story/morning/weekends/rules/CTA/footer/meta rewritten EN+AR; icons `i-crescent`, `i-shell`, `i-khatam`; Arabic creed; verifier gains borrow/two-boards/old-tagline guards and identity requirements. `app.js` STRINGS, manifest, 404 aligned. (All under the same uncommitted overhaul until the next commit.)
+- **2026-12-30 (art)** — hand-authored SVG generators in `$TMP/work/` (outside repo): `hero.py` → `hero-dawn.svg` (thobe/ghutra paddler, sun through mosque/majlis skyline, dhows, khatam rosettes, glitter/ripples), `story.py` → `story-poster.svg` (oyster shell & pearl before coral sun), `morning.py` → `community-morning.svg` (dallah, 3 finjan, dates, sadu cloth, boards), `cta.py` → `cta-panorama.svg` (mosque skyline + 7 paddlers); `khatam-tile.svg` authored for the Roots pattern. Rendered and visually reviewed (`$TMP/mapwork/*.png`). `scripts/inline-hero.mjs` added (`--check` in verify). `og-cover.jpg` re-shot from the live hero with hidden motion toggle/dock.
+- **2026-12-30 (map)** — `scripts/map/build-map.mjs` + `geo.json`: real OSM geography projected to 800×640 (east-facing Sadaf Beach, park peninsula, Al Khan lagoon, Arabian Gulf, Al Khaleej St, car entrance, parking, dashed walking route, pin at 25.318781,55.35075), bilingual EN/AR labels with RTL `text-anchor` overrides, compass, scale bar, khatam pin; caption + OpenStreetMap attribution; `--check`/`--preview`. CSS map typography rewritten. Moved the “ARABIAN GULF” water label to x=600 to avoid collision with Sharjah.
+- **2026-12-30 (welcome for non-Muslim members)** — see §5c. Open-door band + hero/roots/pillars/rules/CTA/footer/meta/STRINGS tweaks; CSS `.roots__open*` (+ `text-wrap: balance`); verifier requires the welcome lines; `interactions.mjs` checks `#roots`, open-door heading, map pin/credit and absence of forbidden wording; `screens.mjs` adds `#roots` target.
+- **2026-12-30 (QA + docs)** — `verify` passes (218 pairs, 78 ids, 19 assets, hero+map sync); interactions all PASS; contrast 0 low-contrast EN & AR; screenshots EN/AR 1440 and 390 with 0 CSP violations / no overflow; OG card rebuilt. README, design-notes, content-audit, continuation updated. Working tree committed and pushed.

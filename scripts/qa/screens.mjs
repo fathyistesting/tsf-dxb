@@ -30,6 +30,7 @@ const prefix = `${lang}${mobile ? "-m" : ""}`;
 await page.shot(`${out}/${prefix}-hero.png`);
 
 const targets = [
+  ["roots", "#roots", mobile ? 64 : 70],
   ["story", "#story", mobile ? 64 : 70],
   ["stats", ".stats", mobile ? 64 : 100],
   ["morning", "#morning", mobile ? 64 : 70],

@@ -18,11 +18,31 @@ await page.goto(BASE + "/", 2200);
 
 // 1. Initial English state
 check("initial EN lang/dir", await page.eval(`document.documentElement.lang === "en" && document.documentElement.dir === "ltr"`));
+const enCopy = await page.eval(`({
+  title: document.title,
+  hero: document.querySelector(".hero__title").textContent.replace(/\\s+/g, " ").trim(),
+  roots: document.getElementById("roots-title").textContent.replace(/\\s+/g, " ").trim(),
+  open: document.getElementById("roots-open-title").textContent,
+  mapPin: document.querySelector(".map-pin-label").textContent,
+  credit: document.querySelector(".find__credit, .map-credit, figcaption") ? document.body.textContent.includes("OpenStreetMap contributors") : false,
+  borrow: /borrow/i.test(document.body.textContent),
+  boards: document.body.textContent.includes("Our own boards")
+})`);
+check("EN hero + roots + open-door + map copy", enCopy.title.includes("Rooted in faith, risen from the sea") && enCopy.hero === "Rooted in faith, risen from the sea." && enCopy.roots === "Muslim first. Arab to the core." && enCopy.open === "Nobody here is a guest." && enCopy.mapPin === "Beach 4 · we meet here" && enCopy.credit && enCopy.boards && !enCopy.borrow, JSON.stringify(enCopy));
 
 // 2. Language toggle AR + back
 await page.eval(`document.querySelector('.site-header [data-lang="ar"]').click()`);
 await sleep(300);
-check("AR switch sets lang/dir/storage/title", await page.eval(`document.documentElement.lang === "ar" && document.documentElement.dir === "rtl" && localStorage.getItem("tsf-dxb-lang") === "ar" && document.title.includes("اعثر على قبلتك")`));
+check("AR switch sets lang/dir/storage/title", await page.eval(`document.documentElement.lang === "ar" && document.documentElement.dir === "rtl" && localStorage.getItem("tsf-dxb-lang") === "ar" && document.title.includes("جذورنا الإيمان، والبحر أصلنا")`));
+const arCopy = await page.eval(`({
+  hero: document.querySelector(".hero__title").textContent.replace(/\\s+/g, " ").trim(),
+  roots: document.getElementById("roots-title").textContent.replace(/\\s+/g, " ").trim(),
+  open: document.getElementById("roots-open-title").textContent,
+  mapPin: document.querySelector(".map-pin-label").textContent,
+  credit: document.body.textContent.includes("مساهمو OpenStreetMap"),
+  borrow: /borrow/i.test(document.body.textContent)
+})`);
+check("AR hero + roots + open-door + map copy", arCopy.hero === "جذورنا الإيمان، والبحر أصلنا." && arCopy.roots === "مسلمون أولاً. وعربٌ إلى النخاع." && arCopy.open === "ما أحدٌ عندنا بضيف." && arCopy.mapPin === "الشاطئ 4 · نقطة اللقاء" && arCopy.credit && !arCopy.borrow, JSON.stringify(arCopy));
 check("AR pressed states", await page.eval(`[...document.querySelectorAll('.lang-switch__btn[data-lang="ar"]')].every(b => b.getAttribute("aria-pressed") === "true")`));
 const arIcs = await page.eval(`(() => {
   window.__dl = {};

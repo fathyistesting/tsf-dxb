@@ -1,130 +1,143 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="storyArtTitle storyArtDesc">
-  <title id="storyArtTitle">First light, Al Mamzar</title>
-  <desc id="storyArtDesc">Screen-print style illustration of a lone paddleboarder crossing a coral sun over layered teal waves.</desc>
+  <title id="storyArtTitle">Sadaf — the shell and the pearl</title>
+  <desc id="storyArtDesc">Screen-print poster: a pearl glowing inside an open oyster shell beneath a coral sun, with two dhows sailing a teal sea at sunrise.</desc>
   <defs>
-    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="1.8" fill="#9BD4C8"/>
-    </pattern>
-    <pattern id="sunDots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="4" cy="4" r="2" fill="#C9362B"/>
-    </pattern>
-    <linearGradient id="skyWash" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F6ECDC"/>
-      <stop offset="1" stop-color="#EFDDC4"/>
-    </linearGradient>
-    <clipPath id="sunClip">
-      <circle cx="440" cy="386" r="238"/>
-    </clipPath>
+    <linearGradient id="paperBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCF6EC"/><stop offset=".55" stop-color="#F8EFE0"/><stop offset="1" stop-color="#F1E2CE"/></linearGradient>
+    <radialGradient id="sunHalo" cx=".5" cy=".5" r=".5"><stop offset=".55" stop-color="#FFCB7C" stop-opacity=".55"/><stop offset="1" stop-color="#FFCB7C" stop-opacity="0"/></radialGradient>
+    <linearGradient id="discG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8E5C"/><stop offset=".6" stop-color="#FF6B45"/><stop offset="1" stop-color="#E04E2C"/></linearGradient>
+    <linearGradient id="fanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EE"/><stop offset=".5" stop-color="#F6D6BA"/><stop offset="1" stop-color="#E9B594"/></linearGradient>
+    <linearGradient id="lipG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDC1A2"/><stop offset="1" stop-color="#D08F73"/></linearGradient>
+    <radialGradient id="pearlG" cx=".36" cy=".32" r=".78"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".34" stop-color="#FFF3E1"/><stop offset=".66" stop-color="#FFD2AE"/><stop offset="1" stop-color="#EE9C7C"/></radialGradient>
+    <radialGradient id="pearlGlow" cx=".5" cy=".5" r=".5"><stop offset=".4" stop-color="#FFE2B8" stop-opacity=".95"/><stop offset="1" stop-color="#FFE2B8" stop-opacity="0"/></radialGradient>
+    <pattern id="dotsInk" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><circle cx="2.5" cy="2.5" r="1.7" fill="#071C24"/></pattern>
+    <pattern id="dotsCoral" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><circle cx="3" cy="3" r="2.1" fill="#FF6B45"/></pattern>
+    <clipPath id="discClip"><circle cx="400" cy="418" r="206"/></clipPath>
+    <clipPath id="frameClip"><rect x="40" y="40" width="720" height="920" rx="16"/></clipPath>
   </defs>
 
-  <rect width="800" height="1000" fill="url(#skyWash)"/>
-
-  <!-- subtle rays -->
-  <g fill="none" stroke="#E8A06E" stroke-width="2" opacity=".55">
-    <circle cx="440" cy="386" r="285"/>
-    <circle cx="440" cy="386" r="330" stroke-dasharray="3 16" stroke-linecap="round"/>
-    <path d="M60 250 L152 310" stroke-dasharray="2 13" stroke-linecap="round"/>
-    <path d="M96 138 L184 230" stroke-dasharray="2 13" stroke-linecap="round"/>
-    <path d="M670 118 L620 198" stroke-dasharray="2 13" stroke-linecap="round"/>
-    <path d="M760 254 L690 294" stroke-dasharray="2 13" stroke-linecap="round"/>
+  <rect width="800" height="1000" fill="url(#paperBg)"/>
+  <rect x="30" y="30" width="740" height="940" rx="24" fill="none" stroke="#071C24" stroke-width="3"/>
+  <rect x="42" y="42" width="716" height="916" rx="16" fill="none" stroke="#071C24" stroke-width="1.2" opacity=".4"/>
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="12.5" letter-spacing="5" fill="#071C24" text-anchor="middle">
+    <text x="400" y="82" opacity=".72">TSF DXB  ·  AL MAMZAR  ·  DUBAI</text>
   </g>
-
-  <!-- sun -->
-  <circle cx="440" cy="386" r="238" fill="#FF6B45"/>
-  <g clip-path="url(#sunClip)">
-    <rect x="202" y="420" width="476" height="220" fill="url(#sunDots)" opacity=".5"/>
-    <circle cx="440" cy="386" r="196" fill="none" stroke="#FFD08A" stroke-width="2" opacity=".6"/>
-    <circle cx="440" cy="386" r="154" fill="none" stroke="#FFD08A" stroke-width="2" opacity=".4"/>
+<path d="M179 77L172.3 78.8L175.8 84.8L169.8 81.3L168 88L166.2 81.3L160.2 84.8L163.7 78.8L157 77L163.7 75.2L160.2 69.2L166.2 72.7L168 66L169.8 72.7L175.8 69.2L172.3 75.2Z" fill="#FF6B45"/>
+<path d="M643 77L636.3 78.8L639.8 84.8L633.8 81.3L632 88L630.2 81.3L624.2 84.8L627.7 78.8L621 77L627.7 75.2L624.2 69.2L630.2 72.7L632 66L633.8 72.7L639.8 69.2L636.3 75.2Z" fill="#FF6B45"/>
+  <circle cx="400" cy="418" r="300" fill="url(#sunHalo)"/>
+  <g stroke="#071C24" stroke-width="3.4" stroke-linecap="round" opacity=".62">
+    <path d="M635.6 432.2 L661.5 433.7"/>
+    <path d="M626.5 484.2 L640 488.1"/>
+    <path d="M606.1 533 L628.8 545.6"/>
+    <path d="M575.4 575.9 L585.8 585.3"/>
+    <path d="M535.8 611 L550.8 632.3"/>
+    <path d="M489.5 636.4 L494.8 649.3"/>
+    <path d="M438.6 650.8 L442.9 676.5"/>
+    <path d="M385.8 653.6 L385 667.6"/>
+    <path d="M333.8 644.5 L326.5 669.5"/>
+    <path d="M285 624.1 L278.2 636.3"/>
+    <path d="M242.1 593.4 L224.7 612.7"/>
+    <path d="M207 553.8 L195.5 561.9"/>
+    <path d="M181.6 507.5 L157.6 517.3"/>
+    <path d="M167.2 456.6 L153.4 458.9"/>
+    <path d="M164.4 403.8 L138.5 402.3"/>
+    <path d="M173.5 351.8 L160 347.9"/>
+    <path d="M193.9 303 L171.2 290.4"/>
+    <path d="M224.6 260.1 L214.2 250.7"/>
+    <path d="M264.2 225 L249.2 203.7"/>
+    <path d="M310.5 199.6 L305.2 186.7"/>
+    <path d="M361.4 185.2 L357.1 159.5"/>
+    <path d="M414.2 182.4 L415 168.4"/>
+    <path d="M466.2 191.5 L473.5 166.5"/>
+    <path d="M515 211.9 L521.8 199.7"/>
+    <path d="M557.9 242.6 L575.3 223.3"/>
+    <path d="M593 282.2 L604.5 274.1"/>
+    <path d="M618.4 328.5 L642.4 318.7"/>
+    <path d="M632.8 379.4 L646.6 377.1"/>
   </g>
-  <path d="M290 512 C342 480 392 494 440 480 C500 462 550 492 606 474" fill="none" stroke="#FFD08A" stroke-width="8" stroke-linecap="round" opacity=".55"/>
-
-  <!-- birds -->
-  <g fill="none" stroke="#0A2B33" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M148 330 C162 314 174 314 188 330 C202 314 214 314 228 330"/>
-    <path d="M590 256 C600 244 610 244 620 256 C630 244 640 244 650 256"/>
-    <path d="M654 304 C660 296 666 296 672 304 C678 296 684 296 690 304"/>
+  <circle cx="411" cy="425" r="206" fill="none" stroke="#187B78" stroke-width="5" opacity=".55"/>
+  <circle cx="400" cy="418" r="206" fill="url(#discG)"/>
+  <g clip-path="url(#discClip)">
+    <rect x="180" y="210" width="440" height="180" fill="url(#dotsInk)" opacity=".2"/>
+    <g fill="#F8F1E6">
+      <rect x="180" y="470" width="440" height="8"/>
+      <rect x="180" y="496" width="440" height="12"/>
+      <rect x="180" y="526" width="440" height="16"/>
+      <rect x="180" y="560" width="440" height="22"/>
+      <rect x="180" y="600" width="440" height="28"/>
+    </g>
   </g>
-
-  <!-- sea layers -->
-  <path d="M0 594 C92 562 182 612 282 590 C378 568 462 614 566 590 C658 568 734 590 800 576 L800 1000 L0 1000Z" fill="#145C60"/>
-  <path d="M0 640 C108 606 206 660 318 634 C426 608 512 654 626 630 C706 614 760 626 800 618 L800 1000 L0 1000Z" fill="#0D434B"/>
-  <path d="M0 712 C114 674 214 726 334 700 C450 674 540 722 646 694 C726 674 770 686 800 678 L800 1000 L0 1000Z" fill="#0A3039"/>
-  <path d="M0 812 C120 768 242 828 376 794 C496 764 592 818 704 788 C748 776 778 780 800 778 L800 1000 L0 1000Z" fill="#07222B"/>
-  <path d="M0 900 C136 858 264 918 402 884 C512 856 620 900 714 876 C752 868 780 872 800 868 L800 1000 L0 1000Z" fill="#04171E"/>
-
-  <!-- sun column on water -->
-  <g>
-    <path d="M322 606 C390 594 488 594 558 606 C508 624 378 624 322 606Z" fill="#FFD08A"/>
-    <path d="M350 632 C404 620 480 620 536 632 C496 650 392 650 350 632Z" fill="#FF8C5B"/>
-    <path d="M328 662 C388 648 494 648 558 662 C506 684 380 684 328 662Z" fill="#FFB56C"/>
-    <path d="M360 698 C406 686 482 686 528 698 C488 718 400 718 360 698Z" fill="#FF7E52"/>
-    <path d="M336 734 C390 722 492 722 548 734 C498 756 386 756 336 734Z" fill="#FFAD67"/>
-    <path d="M368 776 C412 764 478 764 522 776 C486 794 404 794 368 776Z" fill="#F88357"/>
-    <path d="M346 820 C398 808 486 808 538 820 C494 840 390 840 346 820Z" fill="#FFB56C" opacity=".8"/>
-    <path d="M384 866 C418 856 468 856 502 866 C474 882 412 882 384 866Z" fill="#F88357" opacity=".65"/>
+  <circle cx="400" cy="418" r="206" fill="none" stroke="#071C24" stroke-width="4"/>
+  <g fill="none" stroke="#071C24" stroke-width="3.2" stroke-linecap="round">
+    <path d="M128 232q10-12 20 0q10-12 20 0"/>
+    <path d="M176 270q8-9 16 0q8-9 16 0"/>
+    <path d="M612 212q9-11 18 0q9-11 18 0"/>
   </g>
-
-  <!-- halftone overlay on lower sea -->
-  <rect x="0" y="870" width="800" height="130" fill="url(#dots)" opacity=".22"/>
-
-  <!-- wake lines -->
-  <g fill="none" stroke="#D5F0E7" stroke-linecap="round">
-    <path d="M236 664 C280 672 328 668 362 660" stroke-width="3.5" opacity=".65"/>
-    <path d="M504 662 C552 672 606 668 650 652" stroke-width="3.5" opacity=".6"/>
-    <path d="M182 682 C232 692 286 690 328 680" stroke-width="2.5" opacity=".4"/>
-    <path d="M536 686 C586 694 640 686 676 672" stroke-width="2.5" opacity=".38"/>
-    <path d="M62 760 C128 746 198 754 258 748" stroke-width="3" opacity=".28"/>
-    <path d="M554 746 C614 738 684 750 742 738" stroke-width="3" opacity=".28"/>
+  <path d="M36 690 C150 674 260 696 360 684 C470 671 590 694 764 678 L764 962 L36 962Z" fill="#9BD4C8"/>
+  <path d="M36 722 C160 706 300 730 430 716 C560 702 680 724 764 712 L764 962 L36 962Z" fill="#187B78"/>
+  <path d="M36 764 C170 748 320 772 460 758 C590 746 690 762 764 754 L764 962 L36 962Z" fill="#0E4B4F"/>
+  <path d="M36 822 C180 806 330 828 480 814 C610 802 700 816 764 810 L764 962 L36 962Z" fill="#071C24"/>
+  <g fill="none" stroke="#F8F1E6" stroke-width="3" stroke-linecap="round" opacity=".5">
+    <path d="M70 706 q14-6 28 0 t28 0"/><path d="M640 702 q12-6 24 0 t24 0"/>
+    <path d="M88 744 q12-5 24 0 t24 0"/><path d="M622 738 q12-5 24 0 t24 0"/>
+    <path d="M66 790 q12-5 24 0 t24 0"/><path d="M646 782 q12-5 24 0 t24 0"/>
   </g>
+<g transform="translate(148 704) scale(1.06)"><path d="M-58 0 C-36 12 34 12 62 -2 C48 10 34 16 14 18 L-26 18 C-44 16 -52 10 -58 0Z" fill="#071C24"/><path d="M-8 0 L-8 -62" stroke="#071C24" stroke-width="4" fill="none"/><path d="M-6 -66 C30 -40 42 -16 36 2 L-4 2Z" fill="#F8F1E6"/><path d="M-12 -54 C-32 -34 -42 -14 -40 0 L-12 2Z" fill="#FFCB7C"/><path d="M-6 -66 C30 -40 42 -16 36 2" stroke="#071C24" stroke-width="2.4" fill="none"/><path d="M-12 -54 C-32 -34 -42 -14 -40 0" stroke="#071C24" stroke-width="2.4" fill="none"/><path d="M-34 28 q10 -5 20 0 t20 0" stroke="#071C24" stroke-width="2.4" fill="none" opacity=".45" stroke-linecap="round"/></g>
+<g transform="translate(662 700) scale(0.62)"><path d="M-58 0 C-36 12 34 12 62 -2 C48 10 34 16 14 18 L-26 18 C-44 16 -52 10 -58 0Z" fill="#071C24"/><path d="M-8 0 L-8 -62" stroke="#071C24" stroke-width="4" fill="none"/><path d="M-6 -66 C30 -40 42 -16 36 2 L-4 2Z" fill="#F8F1E6"/><path d="M-12 -54 C-32 -34 -42 -14 -40 0 L-12 2Z" fill="#FF6B45"/><path d="M-6 -66 C30 -40 42 -16 36 2" stroke="#071C24" stroke-width="2.4" fill="none"/><path d="M-12 -54 C-32 -34 -42 -14 -40 0" stroke="#071C24" stroke-width="2.4" fill="none"/><path d="M-34 28 q10 -5 20 0 t20 0" stroke="#071C24" stroke-width="2.4" fill="none" opacity=".45" stroke-linecap="round"/></g>
 
-  <!-- sun reflection stripes broken by waves -->
-  <g fill="none" stroke="#0D434B" stroke-width="9" stroke-linecap="round" opacity=".9">
-    <path d="M300 646 C338 632 382 636 414 648"/>
-    <path d="M464 678 C500 668 538 672 570 684"/>
-    <path d="M314 712 C344 698 386 700 412 716"/>
-    <path d="M472 748 C510 734 550 740 580 752"/>
-    <path d="M328 798 C366 784 402 788 434 800"/>
-    <path d="M490 842 C524 832 552 836 578 846"/>
+  <!-- open shell (upper valve) -->
+  <ellipse cx="400" cy="848" rx="196" ry="22" fill="#03131A" opacity=".35"/>
+  <path d="M400 796 L154.6 716.3 Q148.7 668 191.3 644.4 Q200.6 596.6 248.4 587.3 Q272 544.7 320.3 550.6 Q355.9 517.5 400 538 Q444.1 517.5 479.7 550.6 Q528 544.7 551.6 587.3 Q599.4 596.6 608.7 644.4 Q651.3 668 645.4 716.3 Z" fill="url(#fanG)" stroke="#071C24" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M400 796 L158.4 717.5 Q157.6 672.5 194.5 646.7Z" fill="#FFF9F0" opacity=".5"/>
+  <path d="M400 796 L250.7 590.5 Q276.5 553.6 321.5 554.4Z" fill="#FFF9F0" opacity=".5"/>
+  <path d="M400 796 L400 542 Q442.6 527.3 478.5 554.4Z" fill="#FFF9F0" opacity=".5"/>
+  <path d="M400 796 L549.3 590.5 Q592.3 603.7 605.5 646.7Z" fill="#FFF9F0" opacity=".5"/>
+  <g fill="none" stroke="#B53812" stroke-width="3.4" stroke-linecap="round" opacity=".5">
+    <path d="M400 796 L196.1 647.9"/>
+    <path d="M400 796 L251.9 592.1"/>
+    <path d="M400 796 L322.1 556.3"/>
+    <path d="M400 796 L400 544"/>
+    <path d="M400 796 L477.9 556.3"/>
+    <path d="M400 796 L548.1 592.1"/>
+    <path d="M400 796 L603.9 647.9"/>
   </g>
+  <path d="M179.4 724.3 L212.3 659.6 L263.6 608.3 L328.3 575.4 L400 564 L471.7 575.4 L536.4 608.3 L587.7 659.6 L620.6 724.3" fill="none" stroke="#B53812" stroke-width="2.2" opacity=".35" stroke-linejoin="round"/>
+  <path d="M400 796 L154.6 716.3 Q148.7 668 191.3 644.4 Q200.6 596.6 248.4 587.3 Q272 544.7 320.3 550.6 Q355.9 517.5 400 538 Q444.1 517.5 479.7 550.6 Q528 544.7 551.6 587.3 Q599.4 596.6 608.7 644.4 Q651.3 668 645.4 716.3 Z" fill="none" stroke="#071C24" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="400" cy="626" r="132" fill="url(#pearlGlow)"/>
+  <circle cx="400" cy="628" r="84" fill="url(#pearlG)" stroke="#071C24" stroke-width="5"/>
+  <path d="M338 604 A72 72 0 0 1 396 556" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".85"/>
+  <path d="M446 700 A72 72 0 0 0 470 652" fill="none" stroke="#FF6B45" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+  <circle cx="430" cy="668" r="9" fill="#FF6B45" opacity=".35"/>
+  <!-- lower valve, cupping the pearl -->
+  <path d="M232 716 C270 786 336 840 400 840 C464 840 530 786 568 716 C560 800 492 886 400 886 C308 886 240 800 232 716Z" fill="url(#lipG)" stroke="#071C24" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="none" stroke="#B53812" stroke-width="3" stroke-linecap="round" opacity=".45">
+    <path d="M280 786.4 Q301.6 846.4 334 856.4"/>
+    <path d="M320 769.6 Q334.4 829.6 356 863.6"/>
+    <path d="M360 752.8 Q367.2 812.8 378 870.8"/>
+    <path d="M400 736 Q400 796 400 878"/>
+    <path d="M440 752.8 Q432.8 812.8 422 870.8"/>
+    <path d="M480 769.6 Q465.6 829.6 444 863.6"/>
+    <path d="M520 786.4 Q498.4 846.4 466 856.4"/>
+  </g>
+  <path d="M304 800 C340 836 370 852 400 852 C430 852 460 836 496 800" fill="none" stroke="#FFF3E1" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+  <path d="M300 533 Q300 548 315 548 Q300 548 300 563 Q300 548 285 548 Q300 548 300 533Z" fill="#FFCB7C" opacity="1"/>
+  <path d="M500 564 Q500 576 512 576 Q500 576 500 588 Q500 576 488 576 Q500 576 500 564Z" fill="#FF6B45" opacity="1"/>
+  <path d="M462 503 Q462 512 471 512 Q462 512 462 521 Q462 512 453 512 Q462 512 462 503Z" fill="#FFCB7C" opacity="1"/>
+  <path d="M316 652 Q316 660 324 660 Q316 660 316 668 Q316 660 308 660 Q316 660 316 652Z" fill="#FF6B45" opacity=".9"/>
+  <path d="M522 663 Q522 676 535 676 Q522 676 522 689 Q522 676 509 676 Q522 676 522 663Z" fill="#FFCB7C" opacity="1"/>
+  <path d="M252 593 Q252 600 259 600 Q252 600 252 607 Q252 600 245 600 Q252 600 252 593Z" fill="#187B78" opacity=".9"/>
+  <path d="M556 608 Q556 616 564 616 Q556 616 556 624 Q556 616 548 616 Q556 616 556 608Z" fill="#187B78" opacity=".9"/>
+  <path d="M394 460 Q394 470 404 470 Q394 470 394 480 Q394 470 384 470 Q394 470 394 460Z" fill="#FF6B45" opacity=".9"/>
 
-  <!-- BOARDER -->
-  <g transform="translate(432 690)">
-    <!-- board -->
-    <path d="M-124 0 C-78-12 78-12 126 0 C82 11-78 11-124 0Z" fill="#03161D"/>
-    <path d="M-112-3 C-64-11 64-11 114-3" fill="none" stroke="#FFD08A" stroke-width="3" stroke-linecap="round"/>
-    <path d="M-86 9 C-98 22-110 28-120 28 C-104 20-92 13-80 7Z" fill="#03161D"/>
-    <!-- back arm -->
-    <path d="M-10-152 L-42-178 L-76-208" fill="none" stroke="#04171E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- legs -->
-    <path d="M-4-95 L-16-56 L-12-8" fill="none" stroke="#04171E" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M10-95 L20-56 L24-7" fill="none" stroke="#04171E" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- torso -->
-    <path d="M-18-153 C-10-166 12-167 21-154 L24-94 C14-85-3-84-11-92Z" fill="#03161D"/>
-    <!-- head -->
-    <path d="M-2-174 L11-174 L12-154 L-3-154Z" fill="#03161D"/>
-    <circle cx="5" cy="-185" r="15" fill="#03161D"/>
-    <path d="M-10-188 C-10-203 20-206 22-190 C12-196-1-193-10-188Z" fill="#03161D"/>
-    <!-- paddle -->
-    <path d="M-80-216 L102 66" fill="none" stroke="#03161D" stroke-width="5" stroke-linecap="round"/>
-    <path d="M-95-220 L-66-212" fill="none" stroke="#03161D" stroke-width="7" stroke-linecap="round"/>
-    <path d="M88 40 C110 38 132 56 126 80 C120 98 94 90 85 70 C81 60 82 48 88 40Z" fill="#03161D"/>
-    <!-- front arm -->
-    <path d="M20-151 L36-125 L-5-104" fill="none" stroke="#03161D" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- warm rim -->
-    <path d="M21-153 L24-94" fill="none" stroke="#FFD08A" stroke-width="2.2" stroke-linecap="round" opacity=".9"/>
-    <path d="M20-56 L24-7" fill="none" stroke="#FFD08A" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>
-    <path d="M15-197 A15 15 0 0 1 20-182" fill="none" stroke="#FFF1D0" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="42" y="880" width="716" height="78" fill="#071C24"/>
+  <rect x="42" y="880" width="716" height="78" fill="url(#dotsCoral)" opacity=".14"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#F8F1E6">
+    <text x="68" y="924" font-size="38" font-weight="700" font-style="italic">Sadaf</text>
+    <text x="748" y="924" font-size="36" font-weight="700" text-anchor="end" font-family="'Geeza Pro', 'Noto Sans Arabic', Tahoma, sans-serif">صدف</text>
   </g>
-
-  <!-- foreground ripples -->
-  <g fill="none" stroke="#D5F0E7" stroke-linecap="round">
-    <path d="M244 702 C288 712 332 708 368 700" stroke-width="3" opacity=".6"/>
-    <path d="M506 704 C550 716 602 712 646 698" stroke-width="3" opacity=".55"/>
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="3.2" fill="#FFCB7C">
+    <text x="70" y="946">THE SHELL &amp; THE PEARL</text>
+    <text x="746" y="946" text-anchor="end" letter-spacing="0" font-size="14.5" font-family="'Geeza Pro', 'Noto Sans Arabic', Tahoma, sans-serif" fill="#F8F1E6">المحارة واللؤلؤة</text>
   </g>
-
-  <!-- corner marks -->
-  <g fill="#07222B">
-    <circle cx="48" cy="48" r="6"/>
-    <path d="M48 74 L48 94 M74 48 L94 48" stroke="#07222B" stroke-width="2" fill="none" opacity=".4"/>
-  </g>
+<path d="M420 919L407.8 922.2L414.1 933.1L403.2 926.8L400 939L396.8 926.8L385.9 933.1L392.2 922.2L380 919L392.2 915.8L385.9 904.9L396.8 911.2L400 899L403.2 911.2L414.1 904.9L407.8 915.8Z" fill="#FFCB7C"/>
+  <circle cx="400" cy="919" r="5" fill="#FF6B45"/>
 </svg>

@@ -6,6 +6,7 @@
  * It parses the shipped files as text (no browser, no packages) and fails
  * loudly if copy parity, inline-code rules, CSP, links or assets drift.
  */
+import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { dirname, join, normalize, resolve } from "node:path";
@@ -162,7 +163,15 @@ if (!existsSync(join(ROOT, sumsPath))) {
 const required = [
   "25.318781", "55.35075", "wa.me/971569431688", "instagram.com/tsf_dxb/",
   "Sadaf Beach", "Al Mamzar", "5:45", "6:00", "Team Supboard Forever",
-  "assets/logo/tsf-dxb-logo.png", "assets/images/og-cover.jpg"
+  "assets/logo/tsf-dxb-logo.png", "assets/images/og-cover.jpg",
+  // identity & welcome (Muslim first, Arab heritage, open door)
+  "Rooted in faith,", "Muslim first.", "Arab to the core.",
+  "Nobody here is a guest.", "Many of our brothers are not Muslim.",
+  "Muslim or not, Arab or not",
+  // real map
+  'id="mapTitle"', 'id="mapDesc"', "OpenStreetMap contributors",
+  "<!-- MAP:START -->", "<!-- MAP:END -->",
+  "<!-- HERO-ART:START -->", "<!-- HERO-ART:END -->"
 ];
 for (const fact of required) {
   if (!html.includes(fact)) fail(`Required club fact/asset missing from index.html: ${fact}`);
@@ -175,6 +184,39 @@ if (!/(?:var|const|let) DUBAI_OFFSET_MS = 4 \* 60 \* 60 \* 1000;/.test(appJs)) f
 if (!/RRULE:FREQ=WEEKLY;BYDAY=SA,SU/.test(appJs)) fail("Weekly Sat/Sun recurrence rule missing from calendar generator.");
 if (!/TRIGGER:-PT45M/.test(appJs)) fail("45-minute calendar reminder missing.");
 if (!/tsf-dxb-lang/.test(bootJs) || !/tsf-dxb-motion-paused/.test(bootJs)) fail("boot.js no longer restores language/motion preferences.");
+
+/* ---------- 6b. Identity & welcome copy guards ---------- */
+// The club owns its boards. Wording about "borrowed" boards and the old
+// "find your tribe" tagline must never come back into shipped copy.
+const shipped = [
+  ["index.html", html],
+  ["assets/js/app.js", appJs],
+  ["404.html", read("404.html")],
+  ["site.webmanifest", read("site.webmanifest")],
+  ["README.md", read("README.md")]
+];
+for (const [file, text] of shipped) {
+  if (/borrow/i.test(text)) fail(`Forbidden word "borrow" (case-insensitive) found in shipped file ${file}.`);
+  if (/two boards/i.test(text)) fail(`Stale "two boards" wording found in ${file}.`);
+  if (/find your tribe/i.test(text)) fail(`Old "find your tribe" tagline found in ${file}.`);
+}
+if (!/OpenStreetMap contributors/.test(html)) fail("Map attribution to OpenStreetMap contributors is missing.");
+if (!/class="map"/.test(html)) fail("The inline geographic map is missing from index.html.");
+const mapStart = html.indexOf("<!-- MAP:START -->");
+const mapEnd = html.indexOf("<!-- MAP:END -->");
+if (mapStart === -1 || mapEnd === -1 || mapEnd < mapStart) fail("Map markers missing or out of order in index.html.");
+const heroStart = html.indexOf("<!-- HERO-ART:START -->");
+const heroEnd = html.indexOf("<!-- HERO-ART:END -->");
+if (heroStart === -1 || heroEnd === -1 || heroEnd < heroStart) fail("Hero art markers missing or out of order in index.html.");
+// Generated blocks must stay in sync with their hand-authored sources.
+for (const [label, script] of [["hero art", "scripts/inline-hero.mjs"], ["map", "scripts/map/build-map.mjs"]]) {
+  try {
+    execFileSync(process.execPath, [join(ROOT, script), "--check"], { stdio: "pipe" });
+    note(`${label} inline SVG is in sync with its source.`);
+  } catch (err) {
+    fail(`${label} is out of sync with its source — run: node ${script}`);
+  }
+}
 
 /* ---------- 7. Companion files ---------- */
 for (const f of ["404.html", "robots.txt", ".nojekyll", "site.webmanifest", "README.md", "SECURITY.md", "package.json"]) {
