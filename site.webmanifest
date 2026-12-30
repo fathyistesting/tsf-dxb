@@ -1,0 +1,26 @@
+{
+  "name": "TSF DXB — Team Supboard Forever",
+  "short_name": "TSF DXB",
+  "description": "Dubai’s free sunrise paddle and kayak community. Every Saturday and Sunday at 6 AM on Sadaf Beach, Al Mamzar.",
+  "lang": "en",
+  "dir": "auto",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071c24",
+  "theme_color": "#071c24",
+  "icons": [
+    {
+      "src": "assets/logo/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/logo/tsf-dxb-logo.png",
+      "sizes": "320x322",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

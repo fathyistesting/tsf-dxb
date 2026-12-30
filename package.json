@@ -1,0 +1,16 @@
+{
+  "name": "tsf-dxb",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TSF DXB — Team Supboard Forever. Bilingual (EN/AR) static site for Dubai's free weekend sunrise paddle and kayak community.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "serve": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "verify": "node scripts/verify.mjs",
+    "check": "node scripts/verify.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

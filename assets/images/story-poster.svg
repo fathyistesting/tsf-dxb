@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="storyArtTitle storyArtDesc">
+  <title id="storyArtTitle">First light, Al Mamzar</title>
+  <desc id="storyArtDesc">Screen-print style illustration of a lone paddleboarder crossing a coral sun over layered teal waves.</desc>
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#9BD4C8"/>
+    </pattern>
+    <pattern id="sunDots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#C9362B"/>
+    </pattern>
+    <linearGradient id="skyWash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6ECDC"/>
+      <stop offset="1" stop-color="#EFDDC4"/>
+    </linearGradient>
+    <clipPath id="sunClip">
+      <circle cx="440" cy="386" r="238"/>
+    </clipPath>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#skyWash)"/>
+
+  <!-- subtle rays -->
+  <g fill="none" stroke="#E8A06E" stroke-width="2" opacity=".55">
+    <circle cx="440" cy="386" r="285"/>
+    <circle cx="440" cy="386" r="330" stroke-dasharray="3 16" stroke-linecap="round"/>
+    <path d="M60 250 L152 310" stroke-dasharray="2 13" stroke-linecap="round"/>
+    <path d="M96 138 L184 230" stroke-dasharray="2 13" stroke-linecap="round"/>
+    <path d="M670 118 L620 198" stroke-dasharray="2 13" stroke-linecap="round"/>
+    <path d="M760 254 L690 294" stroke-dasharray="2 13" stroke-linecap="round"/>
+  </g>
+
+  <!-- sun -->
+  <circle cx="440" cy="386" r="238" fill="#FF6B45"/>
+  <g clip-path="url(#sunClip)">
+    <rect x="202" y="420" width="476" height="220" fill="url(#sunDots)" opacity=".5"/>
+    <circle cx="440" cy="386" r="196" fill="none" stroke="#FFD08A" stroke-width="2" opacity=".6"/>
+    <circle cx="440" cy="386" r="154" fill="none" stroke="#FFD08A" stroke-width="2" opacity=".4"/>
+  </g>
+  <path d="M290 512 C342 480 392 494 440 480 C500 462 550 492 606 474" fill="none" stroke="#FFD08A" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+
+  <!-- birds -->
+  <g fill="none" stroke="#0A2B33" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M148 330 C162 314 174 314 188 330 C202 314 214 314 228 330"/>
+    <path d="M590 256 C600 244 610 244 620 256 C630 244 640 244 650 256"/>
+    <path d="M654 304 C660 296 666 296 672 304 C678 296 684 296 690 304"/>
+  </g>
+
+  <!-- sea layers -->
+  <path d="M0 594 C92 562 182 612 282 590 C378 568 462 614 566 590 C658 568 734 590 800 576 L800 1000 L0 1000Z" fill="#145C60"/>
+  <path d="M0 640 C108 606 206 660 318 634 C426 608 512 654 626 630 C706 614 760 626 800 618 L800 1000 L0 1000Z" fill="#0D434B"/>
+  <path d="M0 712 C114 674 214 726 334 700 C450 674 540 722 646 694 C726 674 770 686 800 678 L800 1000 L0 1000Z" fill="#0A3039"/>
+  <path d="M0 812 C120 768 242 828 376 794 C496 764 592 818 704 788 C748 776 778 780 800 778 L800 1000 L0 1000Z" fill="#07222B"/>
+  <path d="M0 900 C136 858 264 918 402 884 C512 856 620 900 714 876 C752 868 780 872 800 868 L800 1000 L0 1000Z" fill="#04171E"/>
+
+  <!-- sun column on water -->
+  <g>
+    <path d="M322 606 C390 594 488 594 558 606 C508 624 378 624 322 606Z" fill="#FFD08A"/>
+    <path d="M350 632 C404 620 480 620 536 632 C496 650 392 650 350 632Z" fill="#FF8C5B"/>
+    <path d="M328 662 C388 648 494 648 558 662 C506 684 380 684 328 662Z" fill="#FFB56C"/>
+    <path d="M360 698 C406 686 482 686 528 698 C488 718 400 718 360 698Z" fill="#FF7E52"/>
+    <path d="M336 734 C390 722 492 722 548 734 C498 756 386 756 336 734Z" fill="#FFAD67"/>
+    <path d="M368 776 C412 764 478 764 522 776 C486 794 404 794 368 776Z" fill="#F88357"/>
+    <path d="M346 820 C398 808 486 808 538 820 C494 840 390 840 346 820Z" fill="#FFB56C" opacity=".8"/>
+    <path d="M384 866 C418 856 468 856 502 866 C474 882 412 882 384 866Z" fill="#F88357" opacity=".65"/>
+  </g>
+
+  <!-- halftone overlay on lower sea -->
+  <rect x="0" y="870" width="800" height="130" fill="url(#dots)" opacity=".22"/>
+
+  <!-- wake lines -->
+  <g fill="none" stroke="#D5F0E7" stroke-linecap="round">
+    <path d="M236 664 C280 672 328 668 362 660" stroke-width="3.5" opacity=".65"/>
+    <path d="M504 662 C552 672 606 668 650 652" stroke-width="3.5" opacity=".6"/>
+    <path d="M182 682 C232 692 286 690 328 680" stroke-width="2.5" opacity=".4"/>
+    <path d="M536 686 C586 694 640 686 676 672" stroke-width="2.5" opacity=".38"/>
+    <path d="M62 760 C128 746 198 754 258 748" stroke-width="3" opacity=".28"/>
+    <path d="M554 746 C614 738 684 750 742 738" stroke-width="3" opacity=".28"/>
+  </g>
+
+  <!-- sun reflection stripes broken by waves -->
+  <g fill="none" stroke="#0D434B" stroke-width="9" stroke-linecap="round" opacity=".9">
+    <path d="M300 646 C338 632 382 636 414 648"/>
+    <path d="M464 678 C500 668 538 672 570 684"/>
+    <path d="M314 712 C344 698 386 700 412 716"/>
+    <path d="M472 748 C510 734 550 740 580 752"/>
+    <path d="M328 798 C366 784 402 788 434 800"/>
+    <path d="M490 842 C524 832 552 836 578 846"/>
+  </g>
+
+  <!-- BOARDER -->
+  <g transform="translate(432 690)">
+    <!-- board -->
+    <path d="M-124 0 C-78-12 78-12 126 0 C82 11-78 11-124 0Z" fill="#03161D"/>
+    <path d="M-112-3 C-64-11 64-11 114-3" fill="none" stroke="#FFD08A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-86 9 C-98 22-110 28-120 28 C-104 20-92 13-80 7Z" fill="#03161D"/>
+    <!-- back arm -->
+    <path d="M-10-152 L-42-178 L-76-208" fill="none" stroke="#04171E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- legs -->
+    <path d="M-4-95 L-16-56 L-12-8" fill="none" stroke="#04171E" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M10-95 L20-56 L24-7" fill="none" stroke="#04171E" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- torso -->
+    <path d="M-18-153 C-10-166 12-167 21-154 L24-94 C14-85-3-84-11-92Z" fill="#03161D"/>
+    <!-- head -->
+    <path d="M-2-174 L11-174 L12-154 L-3-154Z" fill="#03161D"/>
+    <circle cx="5" cy="-185" r="15" fill="#03161D"/>
+    <path d="M-10-188 C-10-203 20-206 22-190 C12-196-1-193-10-188Z" fill="#03161D"/>
+    <!-- paddle -->
+    <path d="M-80-216 L102 66" fill="none" stroke="#03161D" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-95-220 L-66-212" fill="none" stroke="#03161D" stroke-width="7" stroke-linecap="round"/>
+    <path d="M88 40 C110 38 132 56 126 80 C120 98 94 90 85 70 C81 60 82 48 88 40Z" fill="#03161D"/>
+    <!-- front arm -->
+    <path d="M20-151 L36-125 L-5-104" fill="none" stroke="#03161D" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- warm rim -->
+    <path d="M21-153 L24-94" fill="none" stroke="#FFD08A" stroke-width="2.2" stroke-linecap="round" opacity=".9"/>
+    <path d="M20-56 L24-7" fill="none" stroke="#FFD08A" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>
+    <path d="M15-197 A15 15 0 0 1 20-182" fill="none" stroke="#FFF1D0" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- foreground ripples -->
+  <g fill="none" stroke="#D5F0E7" stroke-linecap="round">
+    <path d="M244 702 C288 712 332 708 368 700" stroke-width="3" opacity=".6"/>
+    <path d="M506 704 C550 716 602 712 646 698" stroke-width="3" opacity=".55"/>
+  </g>
+
+  <!-- corner marks -->
+  <g fill="#07222B">
+    <circle cx="48" cy="48" r="6"/>
+    <path d="M48 74 L48 94 M74 48 L94 48" stroke="#07222B" stroke-width="2" fill="none" opacity=".4"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local preview / build output
+_site/
+node_modules/
+
+# Local env & logs
+.env
+.env.*
+*.log

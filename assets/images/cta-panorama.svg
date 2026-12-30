@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="ctaTitle ctaDesc">
+  <title id="ctaTitle">Paddling together at sunrise</title>
+  <desc id="ctaDesc">Three paddleboarders glide across amber water as the sun rises beside the Dubai skyline.</desc>
+  <defs>
+    <linearGradient id="ctaSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#03131A"/>
+      <stop offset=".3" stop-color="#082631"/>
+      <stop offset=".52" stop-color="#1A454E"/>
+      <stop offset=".68" stop-color="#704F4B"/>
+      <stop offset=".82" stop-color="#D67452"/>
+      <stop offset=".94" stop-color="#FFB066"/>
+      <stop offset="1" stop-color="#FFDA9C"/>
+    </linearGradient>
+    <radialGradient id="ctaSunGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFE8B6" stop-opacity=".95"/>
+      <stop offset=".3" stop-color="#FFAF5B" stop-opacity=".55"/>
+      <stop offset=".64" stop-color="#FF7148" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#FF7148" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ctaSunDisc" cx=".42" cy=".38" r=".7">
+      <stop offset="0" stop-color="#FFF7D8"/>
+      <stop offset=".52" stop-color="#FFD081"/>
+      <stop offset="1" stop-color="#FF7E4C"/>
+    </radialGradient>
+    <linearGradient id="ctaSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8B77B"/>
+      <stop offset=".07" stop-color="#C77C63"/>
+      <stop offset=".22" stop-color="#357672"/>
+      <stop offset=".55" stop-color="#0D434B"/>
+      <stop offset="1" stop-color="#051C24"/>
+    </linearGradient>
+    <linearGradient id="ctaHaze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD79A" stop-opacity="0"/>
+      <stop offset=".6" stop-color="#FFD399" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#FFE3B4" stop-opacity=".85"/>
+    </linearGradient>
+    <filter id="ctaBlur6" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="ctaBlur14" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+
+    <g id="ctaBoarder">
+      <path d="M-138-2 C-86-16 88-16 142-2 C92 13-82 13-138-2Z" fill="#021319"/>
+      <path d="M-126-5 C-72-15 72-15 128-5" fill="none" stroke="#FF8B5E" stroke-width="2.8" stroke-linecap="round" opacity=".9"/>
+      <path d="M-100 10 C-116 26-128 34-138 34 C-120 24-106 14-92 8Z" fill="#021319"/>
+      <path d="M-12-184 L-47-215 L-84-250" fill="none" stroke="#03151B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-5-115 L-19-68 L-15-10" fill="none" stroke="#03151B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M11-115 L22-68 L27-8" fill="none" stroke="#03151B" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-29-8 L-4-6" fill="none" stroke="#03151B" stroke-width="11" stroke-linecap="round"/>
+      <path d="M14-6 L43-6" fill="none" stroke="#03151B" stroke-width="11" stroke-linecap="round"/>
+      <path d="M-21-185 C-13-198 13-200 24-186 L27-114 C16-103-4-101-13-110Z" fill="#03151B"/>
+      <path d="M-3-210 L12-210 L13-187 L-4-187Z" fill="#03151B"/>
+      <circle cx="5" cy="-223" r="17" fill="#03151B"/>
+      <path d="M-12-228 C-12-244 20-248 23-230 C12-236-2-233-12-228Z" fill="#021319"/>
+      <path d="M-88-258 L118 82" fill="none" stroke="#021319" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M-104-262 L-72-254" fill="none" stroke="#021319" stroke-width="8" stroke-linecap="round"/>
+      <path d="M101 48 C125 44 151 64 144 93 C137 113 108 105 98 82 C93 70 95 57 101 48Z" fill="#021319"/>
+      <path d="M22-182 L43-150 L-6-126" fill="none" stroke="#03151B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24-183 L27-114" fill="none" stroke="#FFB46E" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+      <path d="M22-68 L27-8" fill="none" stroke="#FFB46E" stroke-width="2.4" stroke-linecap="round" opacity=".65"/>
+      <path d="M14-232 A17 17 0 0 1 22-218" fill="none" stroke="#FFD08D" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>
+    </g>
+  </defs>
+
+  <rect width="1600" height="534" fill="url(#ctaSky)"/>
+  <g fill="#FFE6BC" opacity=".55">
+    <circle cx="920" cy="86" r="1.6"/>
+    <circle cx="1084" cy="48" r="1.4"/>
+    <circle cx="1284" cy="92" r="1.5"/>
+    <circle cx="1436" cy="54" r="1.2"/>
+  </g>
+
+  <!-- clouds -->
+  <g filter="url(#ctaBlur6)">
+    <path d="M660 162 C820 136 960 172 1116 150 C1246 132 1366 158 1620 122 L1620 182 C1450 204 1276 186 1130 200 C982 214 824 206 660 190Z" fill="#07222B" opacity=".8"/>
+    <path d="M820 322 C960 302 1080 320 1200 304 C1310 290 1420 308 1600 282 L1600 332 C1450 350 1310 336 1190 346 C1060 358 930 354 820 340Z" fill="#1A3D43" opacity=".62"/>
+    <path d="M846 444 C978 428 1094 440 1210 428 C1330 416 1450 430 1620 410 L1620 442 C1470 456 1340 446 1218 456 C1090 466 962 462 846 454Z" fill="#FFB06B" opacity=".36"/>
+  </g>
+
+  <!-- sun -->
+  <circle cx="1134" cy="472" r="420" fill="url(#ctaSunGlow)" class="hero-glow"/>
+  <circle cx="1134" cy="472" r="182" fill="url(#ctaSunDisc)"/>
+  <circle cx="1134" cy="472" r="187" fill="none" stroke="#FFE8B8" stroke-width="2" opacity=".35"/>
+
+  <!-- skyline -->
+  <g fill="#11353D" opacity=".62">
+    <path d="M1182 534 L1190 470 L1198 462 L1202 428 L1210 424 L1216 456 L1228 462 L1236 534Z"/>
+    <path d="M1230 534 L1236 478 L1242 414 L1245 352 L1246 310 L1249 350 L1250 286 L1252 350 L1255 310 L1258 414 L1264 478 L1272 534Z"/>
+    <path d="M1260 534 L1268 472 L1278 464 L1282 428 L1292 424 L1296 460 L1308 468 L1316 534Z"/>
+    <path d="M1312 534 L1320 458 L1330 448 L1334 398 L1344 394 L1348 440 L1360 448 L1368 534Z"/>
+    <path d="M1360 534 L1368 478 L1380 468 L1384 442 L1394 438 L1400 468 L1412 478 L1420 534Z"/>
+    <path d="M1450 534 L1452 450 C1462 410 1478 386 1494 366 L1494 406 L1502 410 L1510 534Z"/>
+    <path d="M1500 534 L1508 472 L1516 468 L1528 436 L1534 470 L1546 476 L1554 534Z"/>
+    <path d="M1288 534 L1294 490 L1304 484 L1306 470 L1312 474 L1316 486 L1326 492 L1332 534Z" opacity=".8"/>
+  </g>
+  <rect x="0" y="468" width="1600" height="70" fill="url(#ctaHaze)" opacity=".75"/>
+
+  <!-- sea -->
+  <rect x="0" y="534" width="1600" height="366" fill="url(#ctaSea)"/>
+  <rect x="0" y="534" width="1600" height="3" fill="#FFE4B8" opacity=".55"/>
+
+  <g filter="url(#ctaBlur6)">
+    <path d="M1020 538 Q1134 528 1250 538 Q1142 552 1020 538Z" fill="#FFE9BE" opacity=".96"/>
+    <path d="M1040 556 Q1136 546 1232 556 Q1146 572 1040 556Z" fill="#FFD08F" opacity=".85"/>
+    <path d="M1002 580 Q1132 568 1264 580 Q1142 600 1002 580Z" fill="#FFB574" opacity=".68"/>
+    <path d="M1046 610 Q1132 598 1222 610 Q1140 630 1046 610Z" fill="#FFC17C" opacity=".6"/>
+    <path d="M986 648 Q1134 634 1282 648 Q1140 672 986 648Z" fill="#FF9E66" opacity=".45"/>
+    <path d="M1044 696 Q1132 684 1222 696 Q1138 716 1044 696Z" fill="#FFAF6C" opacity=".4"/>
+    <path d="M1018 758 Q1134 744 1250 758 Q1138 782 1018 758Z" fill="#F58E5F" opacity=".3"/>
+    <path d="M1052 826 Q1134 814 1218 826 Q1138 846 1052 826Z" fill="#FFA268" opacity=".22"/>
+  </g>
+
+  <!-- waves -->
+  <g fill="none" stroke="#A9DDD2" stroke-linecap="round">
+    <path d="M0 560 C140 552 240 566 380 558 C480 552 560 560 650 554" stroke-width="1.6" opacity=".28"/>
+    <path d="M0 616 C140 606 268 622 408 610 C488 604 540 610 600 606" stroke-width="2.2" opacity=".22"/>
+    <path d="M0 702 C134 686 282 710 430 692 C520 680 588 686 654 680" stroke-width="2.8" opacity=".22"/>
+    <path d="M1280 612 C1380 602 1500 614 1620 602" stroke-width="2" opacity=".24"/>
+    <path d="M1300 682 C1404 670 1508 682 1620 668" stroke-width="2.6" opacity=".22"/>
+  </g>
+  <g fill="none" stroke="#03151C" stroke-linecap="round">
+    <path d="M-20 744 C124 716 280 746 432 724 C548 708 654 714 762 706" stroke-width="5" opacity=".5"/>
+    <path d="M-20 826 C130 792 300 832 468 802 C590 780 700 786 804 778" stroke-width="8" opacity=".58"/>
+    <path d="M1290 760 C1390 744 1504 756 1620 740" stroke-width="5" opacity=".45"/>
+    <path d="M1380 838 C1464 822 1544 830 1620 820" stroke-width="7" opacity=".45"/>
+  </g>
+
+  <!-- distant paddler -->
+  <g transform="translate(908 662) scale(.44)" opacity=".76">
+    <use href="#ctaBoarder"/>
+  </g>
+  <g transform="translate(1402 634) scale(.5)" opacity=".84">
+    <use href="#ctaBoarder"/>
+  </g>
+
+  <!-- main paddler reflection + main -->
+  <g transform="translate(1134 714) scale(1 -.4)" opacity=".18" filter="url(#ctaBlur6)">
+    <use href="#ctaBoarder"/>
+  </g>
+  <g transform="translate(1134 714) scale(1.06)">
+    <ellipse cx="6" cy="15" rx="156" ry="14" fill="#021218" opacity=".55" filter="url(#ctaBlur6)"/>
+    <g class="hero-paddler">
+      <use href="#ctaBoarder"/>
+    </g>
+    <g fill="none" stroke="#C7ECE2" stroke-linecap="round">
+      <path d="M-168 8 C-132 22-84 24-32 20" stroke-width="2.2" opacity=".55"/>
+      <path d="M92 20 C134 24 168 18 194 8" stroke-width="2.2" opacity=".5"/>
+      <path d="M116 64 C144 70 168 66 186 58" stroke-width="2" opacity=".45"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="heroArtTitle heroArtDesc">
+  <title id="heroArtTitle">Sunrise paddle at Al Mamzar</title>
+  <desc id="heroArtDesc">A lone paddleboarder glides across a glowing sea at first light, with the Dubai skyline hazy on the horizon.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#03131A"/>
+      <stop offset=".28" stop-color="#082530"/>
+      <stop offset=".46" stop-color="#153E48"/>
+      <stop offset=".6" stop-color="#4A5659"/>
+      <stop offset=".72" stop-color="#A86252"/>
+      <stop offset=".84" stop-color="#EF8B5C"/>
+      <stop offset=".94" stop-color="#FFC173"/>
+      <stop offset="1" stop-color="#FFE2AC"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFE6B0" stop-opacity=".95"/>
+      <stop offset=".24" stop-color="#FFB55F" stop-opacity=".7"/>
+      <stop offset=".56" stop-color="#FF7E4C" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#FF6B45" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunDisc" cx=".42" cy=".38" r=".68">
+      <stop offset="0" stop-color="#FFF8DC"/>
+      <stop offset=".5" stop-color="#FFD88A"/>
+      <stop offset="1" stop-color="#FF8C55"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7B27A"/>
+      <stop offset=".06" stop-color="#CA8168"/>
+      <stop offset=".2" stop-color="#387A75"/>
+      <stop offset=".52" stop-color="#0F4A51"/>
+      <stop offset=".82" stop-color="#072B34"/>
+      <stop offset="1" stop-color="#04171E"/>
+    </linearGradient>
+    <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD9A0" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#FFD39A" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFE4B7" stop-opacity=".85"/>
+    </linearGradient>
+    <linearGradient id="cloudDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#03151C" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#0B2C35" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="cloudWarm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8B58" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#8C4A46" stop-opacity=".35"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx=".5" cy=".45" r=".75">
+      <stop offset=".55" stop-color="#03131A" stop-opacity="0"/>
+      <stop offset="1" stop-color="#03131A" stop-opacity=".72"/>
+    </radialGradient>
+    <filter id="blur6" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="blur14" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="blur2" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+
+    <g id="paddler">
+      <!-- board -->
+      <path d="M-138-2 C-86-16 88-16 142-2 C92 13-82 13-138-2Z" fill="#03151B"/>
+      <path d="M-126-5 C-72-15 72-15 128-5" fill="none" stroke="#FF8B5E" stroke-width="2.6" stroke-linecap="round" opacity=".85"/>
+      <path d="M-100 10 C-116 26-128 34-138 34 C-120 24-106 14-92 8Z" fill="#03151B"/>
+      <!-- back arm -->
+      <path d="M-12-184 L-47-215 L-84-250" fill="none" stroke="#04171E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- legs -->
+      <path d="M-5-115 L-19-68 L-15-10" fill="none" stroke="#04171E" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M11-115 L22-68 L27-8" fill="none" stroke="#04171E" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-29-8 L-4-6" fill="none" stroke="#04171E" stroke-width="11" stroke-linecap="round"/>
+      <path d="M14-6 L43-6" fill="none" stroke="#04171E" stroke-width="11" stroke-linecap="round"/>
+      <!-- torso -->
+      <path d="M-21-185 C-13-198 13-200 24-186 L27-114 C16-103-4-101-13-110Z" fill="#04171E"/>
+      <!-- neck and head -->
+      <path d="M-3-210 L12-210 L13-187 L-4-187Z" fill="#04171E"/>
+      <circle cx="5" cy="-223" r="17" fill="#04171E"/>
+      <path d="M-12-228 C-12-244 20-248 23-230 C12-236-2-233-12-228Z" fill="#03151B"/>
+      <!-- paddle shaft and blade -->
+      <path d="M-88-258 L118 82" fill="none" stroke="#03151B" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M-104-262 L-72-254" fill="none" stroke="#03151B" stroke-width="8" stroke-linecap="round"/>
+      <path d="M101 48 C125 44 151 64 144 93 C137 113 108 105 98 82 C93 70 95 57 101 48Z" fill="#03151B"/>
+      <!-- front arm -->
+      <path d="M22-182 L43-150 L-6-126" fill="none" stroke="#04171E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- warm rim light -->
+      <path d="M24-183 L27-114" fill="none" stroke="#FFB46E" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+      <path d="M22-68 L27-8" fill="none" stroke="#FFB46E" stroke-width="2.4" stroke-linecap="round" opacity=".65"/>
+      <path d="M14-232 A17 17 0 0 1 22-218" fill="none" stroke="#FFD08D" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>
+      <path d="M-130-5 C-80-14 60-15 126-6" fill="none" stroke="#FFE2B0" stroke-width="1.4" stroke-linecap="round" opacity=".7"/>
+    </g>
+  </defs>
+
+  <!-- sky -->
+  <rect width="1600" height="604" fill="url(#sky)"/>
+  <g fill="#FFE6BC">
+    <circle cx="86" cy="72" r="1.8" opacity=".7"/>
+    <circle cx="214" cy="44" r="1.4" opacity=".55"/>
+    <circle cx="332" cy="112" r="1.5" opacity=".5"/>
+    <circle cx="462" cy="60" r="1.2" opacity=".45"/>
+    <circle cx="584" cy="138" r="1.3" opacity=".4"/>
+    <circle cx="136" cy="158" r="1.1" opacity=".4"/>
+    <circle cx="730" cy="66" r="1.2" opacity=".35"/>
+  </g>
+
+  <!-- high atmosphere clouds -->
+  <g filter="url(#blur2)">
+    <path d="M-80 128 C120 94 292 138 486 114 C628 96 760 126 892 104 C762 164 498 180 316 160 C188 146 52 166-80 152Z" fill="url(#cloudDark)" opacity=".86"/>
+    <path d="M-60 236 C150 216 300 248 470 228 C586 214 690 228 800 218 C700 262 520 274 360 264 C220 256 80 272-60 260Z" fill="#0C2A33" opacity=".72"/>
+    <path d="M24 328 C160 314 274 332 420 318 C322 350 152 352 24 338Z" fill="#12343C" opacity=".65"/>
+    <path d="M820 248 C966 230 1090 250 1226 236 C1330 226 1450 242 1620 212 L1620 258 C1470 280 1300 264 1178 274 C1046 284 930 282 820 266Z" fill="#153940" opacity=".58"/>
+    <path d="M850 404 C1010 384 1140 400 1270 388 C1400 376 1520 392 1650 372 L1650 402 C1510 416 1390 406 1264 416 C1120 426 980 422 850 414Z" fill="url(#cloudWarm)" opacity=".9"/>
+    <path d="M1010 446 C1120 434 1230 442 1350 432 C1440 424 1540 436 1640 422 L1640 444 C1520 456 1400 446 1290 454 C1180 462 1080 458 1010 452Z" fill="#FFB477" opacity=".36"/>
+  </g>
+
+  <!-- sun halo and disc -->
+  <g class="hero-sun">
+    <circle cx="1168" cy="556" r="430" fill="url(#sunGlow)" class="hero-glow"/>
+    <circle cx="1168" cy="556" r="150" fill="url(#sunDisc)"/>
+    <circle cx="1168" cy="556" r="154" fill="none" stroke="#FFE7B4" stroke-width="2" opacity=".35"/>
+  </g>
+
+  <!-- thin cloud veil across the sun -->
+  <g filter="url(#blur6)" opacity=".7">
+    <path d="M932 520 C1040 502 1122 512 1206 502 C1300 490 1390 504 1500 486 L1500 510 C1390 524 1290 516 1204 524 C1104 534 1016 530 932 534Z" fill="#9B5A4E" opacity=".62"/>
+    <path d="M1000 590 C1090 580 1230 582 1340 578 C1270 598 1100 602 1000 590Z" fill="#FFD69A" opacity=".7"/>
+  </g>
+
+  <!-- hazy Dubai skyline -->
+  <g fill="#10333B" opacity=".62" class="hero-skyline">
+    <path d="M-20 600 L-20 586 L90 586 L108 574 L126 586 L210 586 L226 568 L244 586 L310 586 L318 600Z"/>
+    <path d="M1228 600 L1236 520 L1244 512 L1248 474 L1256 470 L1262 506 L1274 512 L1280 600Z"/>
+    <path d="M1274 600 L1282 546 L1288 536 L1290 486 L1298 482 L1302 526 L1310 534 L1310 600Z"/>
+    <path d="M1292 600 L1298 520 L1303 468 L1305 402 L1306 356 L1309 398 L1310 330 L1312 398 L1314 356 L1316 404 L1319 468 L1325 520 L1332 600Z" fill="#0D2F37"/>
+    <path d="M1320 600 L1328 540 L1338 530 L1342 494 L1352 490 L1356 526 L1366 534 L1372 600Z"/>
+    <path d="M1366 600 L1374 514 L1384 506 L1388 452 L1398 448 L1402 492 L1414 500 L1420 600Z"/>
+    <path d="M1414 600 L1424 540 L1436 530 L1440 502 L1448 498 L1452 530 L1464 538 L1474 600Z"/>
+    <path d="M1500 600 L1501 520 C1508 480 1524 446 1538 426 L1538 468 L1544 470 L1552 600Z"/>
+    <path d="M1540 600 L1546 538 L1554 534 L1566 502 L1572 538 L1584 542 L1590 600Z"/>
+    <path d="M136 600 L144 554 L152 548 L156 526 L164 522 L168 548 L178 554 L186 600Z" opacity=".7"/>
+    <path d="M198 600 L208 562 L220 558 L224 542 L232 546 L236 562 L248 568 L258 600Z" opacity=".6"/>
+  </g>
+  <rect x="0" y="534" width="1600" height="74" fill="url(#haze)" opacity=".75"/>
+
+  <!-- sea -->
+  <rect x="0" y="600" width="1600" height="400" fill="url(#sea)"/>
+  <rect x="0" y="600" width="1600" height="3" fill="#FFE3B4" opacity=".55"/>
+
+  <!-- sun glitter path -->
+  <g class="hero-reflection" filter="url(#blur6)">
+    <path d="M1050 604 Q1168 594 1288 604 Q1176 618 1050 604Z" fill="#FFE9BE" opacity=".96"/>
+    <path d="M1076 620 Q1172 612 1262 620 Q1180 636 1076 620Z" fill="#FFD18F" opacity=".9"/>
+    <path d="M1020 640 Q1168 628 1312 640 Q1178 660 1020 640Z" fill="#FFB877" opacity=".74"/>
+    <path d="M1064 664 Q1162 652 1268 664 Q1170 684 1064 664Z" fill="#FFC380" opacity=".7"/>
+    <path d="M1000 690 Q1158 676 1318 690 Q1168 714 1000 690Z" fill="#FF9F68" opacity=".55"/>
+    <path d="M1082 720 Q1168 708 1254 720 Q1170 740 1082 720Z" fill="#FFB572" opacity=".52"/>
+    <path d="M1034 754 Q1164 740 1294 754 Q1168 778 1034 754Z" fill="#F99262" opacity=".4"/>
+    <path d="M1102 794 Q1170 784 1238 794 Q1172 810 1102 794Z" fill="#FFAC6B" opacity=".34"/>
+    <path d="M1054 838 Q1168 826 1282 838 Q1170 860 1054 838Z" fill="#F58B5D" opacity=".26"/>
+    <path d="M1112 890 Q1170 882 1228 890 Q1172 904 1112 890Z" fill="#FFA36A" opacity=".18"/>
+    <path d="M1082 944 Q1168 936 1254 944 Q1170 956 1082 944Z" fill="#F18D5D" opacity=".12"/>
+  </g>
+  <g fill="#FFE8BE" class="hero-glitter">
+    <ellipse cx="1110" cy="612" rx="30" ry="2.2" opacity=".9"/>
+    <ellipse cx="1194" cy="632" rx="52" ry="2.6" opacity=".7"/>
+    <ellipse cx="1134" cy="650" rx="24" ry="2.2" opacity=".8"/>
+    <ellipse cx="1216" cy="676" rx="42" ry="2.8" opacity=".55"/>
+    <ellipse cx="1124" cy="704" rx="34" ry="2.5" opacity=".55"/>
+    <ellipse cx="1182" cy="742" rx="28" ry="2.5" opacity=".45"/>
+    <ellipse cx="1132" cy="780" rx="46" ry="3" opacity=".33"/>
+    <ellipse cx="1212" cy="820" rx="30" ry="2.8" opacity=".26"/>
+    <ellipse cx="1152" cy="870" rx="52" ry="3.4" opacity=".2"/>
+  </g>
+
+  <!-- distant water texture -->
+  <g fill="none" stroke="#A9DDD2" stroke-linecap="round" class="hero-lines">
+    <path d="M0 618 C120 612 210 622 330 616 C410 612 470 618 540 614" stroke-width="1.3" opacity=".3"/>
+    <path d="M612 608 C700 604 760 610 840 606" stroke-width="1.1" opacity=".28"/>
+    <path d="M1340 614 C1420 608 1500 616 1600 610" stroke-width="1.3" opacity=".35"/>
+    <path d="M120 644 C240 636 322 648 438 642 C520 638 570 642 640 638" stroke-width="1.8" opacity=".22"/>
+    <path d="M70 686 C190 676 318 692 446 680 C520 674 584 680 660 676" stroke-width="2.1" opacity=".24"/>
+    <path d="M0 742 C96 730 210 746 330 736 C410 730 462 736 522 732" stroke-width="2.3" opacity=".2"/>
+    <path d="M1330 672 C1400 666 1480 674 1600 666" stroke-width="1.6" opacity=".24"/>
+    <path d="M1300 722 C1390 714 1480 724 1600 716" stroke-width="2" opacity=".2"/>
+    <path d="M1360 792 C1440 782 1510 792 1600 784" stroke-width="2.6" opacity=".18"/>
+  </g>
+  <g fill="none" stroke="#03161D" stroke-linecap="round" class="hero-swells">
+    <path d="M-20 770 C110 748 250 768 386 752 C490 740 580 746 660 742" stroke-width="3.5" opacity=".45"/>
+    <path d="M-30 848 C88 820 226 846 366 826 C470 812 570 820 680 814" stroke-width="5" opacity=".55"/>
+    <path d="M-20 930 C110 898 264 928 416 902 C528 884 620 890 720 884" stroke-width="7" opacity=".62"/>
+    <path d="M1320 842 C1402 830 1502 842 1620 826" stroke-width="4" opacity=".4"/>
+    <path d="M1400 912 C1470 900 1540 906 1620 896" stroke-width="6" opacity=".42"/>
+  </g>
+
+  <!-- tiny distant paddlers -->
+  <g fill="#03171E" opacity=".62">
+    <ellipse cx="754" cy="616" rx="15" ry="2.2"/>
+    <path d="M752 615 L754 594 L758 594 L760 615Z"/>
+    <circle cx="756" cy="590" r="3.2"/>
+    <path d="M760 595 L768 612" fill="none" stroke="#03171E" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="1446" cy="614" rx="17" ry="2.2"/>
+    <path d="M1444 613 L1446 592 L1450 592 L1452 613Z"/>
+    <circle cx="1448" cy="588" r="3.4"/>
+    <path d="M1452 594 L1461 610" fill="none" stroke="#03171E" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="617" cy="611" rx="10" ry="1.6" opacity=".7"/>
+    <path d="M616 610 L617 597 L620 597 L621 610Z" opacity=".7"/>
+    <circle cx="618.5" cy="594.5" r="2.2" opacity=".7"/>
+  </g>
+
+  <!-- birds -->
+  <g fill="none" stroke="#0B2C35" stroke-width="2.2" stroke-linecap="round" opacity=".7">
+    <path d="M246 214 C254 206 260 206 268 214 C276 206 282 206 290 214"/>
+    <path d="M316 182 C322 176 327 176 333 182 C339 176 344 176 350 182"/>
+    <path d="M412 242 C417 237 421 237 426 242 C431 237 435 237 440 242"/>
+    <path d="M690 302 C695 297 699 297 704 302 C709 297 713 297 718 302"/>
+  </g>
+
+  <!-- reflection of paddler -->
+  <g transform="translate(1088 794) scale(1 -0.42)" opacity=".2" filter="url(#blur2)">
+    <use href="#paddler"/>
+  </g>
+
+  <!-- main paddler -->
+  <g transform="translate(1088 784)">
+    <ellipse cx="6" cy="15" rx="152" ry="14" fill="#021218" opacity=".55" filter="url(#blur6)"/>
+    <g class="hero-paddler">
+      <use href="#paddler"/>
+    </g>
+    <g fill="none" stroke="#C7ECE2" stroke-linecap="round" class="hero-board-ripple">
+      <path d="M-168 8 C-132 22-84 24-32 20" stroke-width="2.2" opacity=".55"/>
+      <path d="M92 20 C134 24 168 18 194 8" stroke-width="2.2" opacity=".5"/>
+      <path d="M116 64 C144 70 168 66 186 58" stroke-width="2" opacity=".5"/>
+      <path d="M-190 28 C-212 34-228 34-246 30" stroke-width="1.6" opacity=".32"/>
+    </g>
+  </g>
+
+  <!-- foreground atmosphere -->
+  <rect width="1600" height="1000" fill="url(#vignette)" opacity=".55"/>
+</svg>

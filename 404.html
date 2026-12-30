@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'self'; form-action 'none'">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#071c24">
+  <title>404 — Lost at sea? | TSF DXB</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/logo/favicon.png">
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      justify-items: center;
+      align-content: center;
+      min-height: 100svh;
+      padding: 32px 22px;
+      background:
+        radial-gradient(58vw 58vw at 82% 78%, rgba(255, 107, 69, 0.34), transparent 62%),
+        radial-gradient(46vw 46vw at 78% 82%, rgba(255, 203, 124, 0.36), transparent 60%),
+        radial-gradient(90vw 70vw at 12% 8%, rgba(24, 123, 120, 0.35), transparent 65%),
+        #071c24;
+      color: #f8f1e6;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: 100%;
+      max-width: 720px;
+      min-width: 0;
+      padding: clamp(26px, 5vw, 52px);
+      border: 1px solid rgba(155, 212, 200, 0.28);
+      border-radius: 30px;
+      background: rgba(7, 28, 36, 0.72);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+      position: relative;
+      overflow: hidden;
+    }
+    main::before {
+      content: "";
+      position: absolute;
+      inset: auto -84px -118px auto;
+      width: 228px;
+      height: 228px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 50% 42%, #ffcb7c 0 36%, #ff6b45 37% 56%, transparent 57%);
+      opacity: 0.5;
+      pointer-events: none;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; margin-bottom: clamp(28px, 5vw, 48px); }
+    .brand img { width: 52px; height: 52px; object-fit: contain; border-radius: 14px; background: #f8f1e6; padding: 3px; }
+    .brand strong { display: block; font-size: 1.1rem; letter-spacing: 0.01em; }
+    .brand span { display: block; font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: #9bd4c8; }
+    .kicker { margin: 0 0 6px; color: #ffcb7c; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
+    .code {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(5rem, 20vw, 9.5rem);
+      font-weight: 600;
+      line-height: 0.86;
+      letter-spacing: -0.04em;
+      color: #ff6b45;
+    }
+    h1 {
+      margin: 8px 0 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 5.6vw, 3.2rem);
+      font-weight: 600;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+    }
+    h1 em { color: #ffcb7c; }
+    p.lead { margin: 18px 0 0; max-width: 46ch; color: rgba(248, 241, 230, 0.82); font-size: 1.02rem; }
+    .ar {
+      margin: 18px 0 0;
+      padding-top: 18px;
+      border-top: 1px solid rgba(155, 212, 200, 0.2);
+      direction: rtl;
+      text-align: right;
+      font-size: 1.05rem;
+      color: rgba(248, 241, 230, 0.9);
+    }
+    .ar strong { display: block; margin-bottom: 4px; font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", sans-serif; font-size: 1.35rem; line-height: 1.5; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: clamp(24px, 4vw, 34px); position: relative; }
+    a.btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(248, 241, 230, 0.36);
+      color: #f8f1e6;
+      font-weight: 600;
+      font-size: 0.97rem;
+      text-decoration: none;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+    a.btn--sun { border-color: transparent; background: #ffcb7c; color: #071c24; }
+    a.btn:hover { transform: translateY(-2px); }
+    a.btn:focus-visible { outline: 3px solid #9bd4c8; outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) {
+      a.btn { transition: none; }
+      a.btn:hover { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <img id="notfound-logo" src="assets/logo/tsf-dxb-logo.png" width="52" height="52" alt="TSF DXB logo">
+      <div>
+        <strong>TSF DXB</strong>
+        <span>Team Supboard Forever</span>
+      </div>
+    </div>
+
+    <p class="kicker">Error 404 · Page not found</p>
+    <p class="code" aria-hidden="true">404</p>
+    <h1>Lost at sea? <em>Follow the sunrise back.</em></h1>
+    <p class="lead">This page has drifted off. The water is still right where we left it — every Saturday and Sunday at 6 AM on Sadaf Beach, Al Mamzar.</p>
+
+    <p class="ar" lang="ar" dir="rtl">
+      <strong>هل ضللت الطريق؟</strong>
+      هذه الصفحة لم تعد موجودة. الماء في مكانه — كل سبت وأحد عند السادسة صباحاً على شاطئ الصدف، الممزر.
+    </p>
+
+    <div class="actions">
+      <a class="btn btn--sun" id="notfound-home" href="./">Back to shore (home)</a>
+      <a class="btn" href="https://wa.me/971569431688" target="_blank" rel="noopener noreferrer">WhatsApp the crew</a>
+    </div>
+  </main>
+
+  <script>
+    /* The 404 document can be shown at any path depth (for example
+       /repo/a/missing). If the relative logo fails to load, walk up the
+       path, find the folder that actually contains assets/logo/tsf-dxb-logo.png
+       and repair the logo + "home" link. No requests are made when the
+       default relative path already works. */
+    (function () {
+      var logo = document.getElementById("notfound-logo");
+      var home = document.getElementById("notfound-home");
+      if (!logo || !home) return;
+      function tryBase(parts) {
+        if (!parts.length) return;
+        var base = parts.join("/") + "/";
+        var probe = new Image();
+        probe.onload = function () {
+          logo.src = base + "assets/logo/tsf-dxb-logo.png";
+          home.href = base;
+        };
+        probe.onerror = function () {
+          tryBase(parts.slice(0, -1));
+        };
+        probe.src = base + "assets/logo/tsf-dxb-logo.png";
+      }
+      logo.addEventListener("error", function () {
+        var parts = location.pathname.split("/");
+        parts.pop();
+        tryBase(parts);
+      });
+    })();
+  </script>
+</body>
+</html>
