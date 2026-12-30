@@ -106,10 +106,10 @@ Headless Chrome for the QA scripts (start once):
 - [x] Commit & push so remote is always resumable
 
 ### Phase 1 — Research & diagnosis
-- [ ] Check if image generation works now (one attempt). Record result here.
-- [ ] Study real geography of Al Mamzar Beach Park (OSM tiles/Overpass; web references) around `25.318781, 55.35075`; identify Sadaf Beach, Beach 4, lagoon, car entrance, parking, roads, borders
-- [ ] Create map projection script (lat/lon → SVG coords) so the new map is geographically faithful
-- [ ] Audit every copy mention of boards identity/heritage to edit
+- [x] Check if image generation works now (one attempt). **Result: still fails — “balance is empty” (OpenCode API billing). Do not retry; hand-author SVG.**
+- [x] Study real geography of Al Mamzar Beach Park (OSM tiles/Overpass; web references) around `25.318781, 55.35075`; identify Sadaf Beach, Beach 4, lagoon, car entrance, parking, roads, borders (see §5b)
+- [ ] Create map projection script (lat/lon → SVG coords) so the new map is geographically faithful (generator `scripts/map/build-map.mjs`, data in `scripts/map/`)
+- [x] Audit every copy mention of boards identity/heritage to edit
 
 ### Phase 2 — Identity & copy (EN + AR)
 - [ ] Remove “borrowed boards”; add verifier rule `no "borrow"` in `index.html` + `app.js`
@@ -152,6 +152,23 @@ Headless Chrome for the QA scripts (start once):
 
 ---
 
+## 5b. Real geography research (OSM, 2026-12-30)
+
+Raw reference extract lives outside the repo in `$TMP/mapref/` (`geom.json`, `gates.json`, `land.json`, tiles z16–z18, debug renders in `$TMP/mapwork/`). Only derived, trimmed geometry goes into `scripts/map/` with OSM ODbL attribution (“© OpenStreetMap contributors”).
+
+**What is actually there** (this corrects the old invented map, which had water to the west):
+
+- **Sadaf Beach** (OSM `Al-Mamzar Park - Sadaf Beach (5)`, way 10573404) is an **east-facing** beach on the Arabian Gulf on the east side of the Al Mamzar Beach Park peninsula. Polygon bbox: lat `25.3176–25.3198`, lon `55.3500–55.3515` (about 200 m × 150 m). The club pin `25.318781, 55.35075` sits at its south-east waterline. Water is to the **east/south-east**; park is to the **west**.
+- **Park**: `leisure=park` way 24504053, bbox lat `25.3159–25.3278`, lon `55.3447–55.3547` — a peninsula between the **Al Khan Lagoon** (`بحيرة الخان`, relation 10903284) on the west and the **Arabian Gulf** (`الخليج العربي`) on the east; lagoon channel/creek mouth crosses the south around lat `25.312–25.316`, lon `55.349–55.353`. South-west of the park (across Al Khaleej St) is Dubai mainland (Al Mamzar / Al Khan blocks).
+- **Beaches inside the park**: Sadaf Beach (east, above) + Danah Beach (way 210558634) which wraps the north/west of the peninsula along the lagoon; the old map's “lagoon blob” is wrong — the lagoon is the large water body on the **west** side.
+- **Car entrances** (OSM says “Vehicle entrance into the park”): outer vehicle gate `25.31603, 55.34868` (south, from the Al Khaleej St / Al Mamzar Beach St roundabout) and inner toll booth `25.31745, 55.34971` (on the park road just north of the gate, right at the south tip of the beach). For visitors by car, “Car entrance” = `25.31603, 55.34868`. Pedestrian entrance `25.31815, 55.34795` (not needed on the map).
+- **Parking** (`amenity=parking`): main fan-shaped car park centred ~`25.3172, 55.3469` (ways 10574161/201129851/201129854/201129855/387681977/10574160/10574198) about 250–300 m west of the pin; another car park at `25.3215–25.3230, 55.3511–55.3520` north of Sadaf Beach. Arrival by car: gate → toll booth → main parking → walk east to the beach (~280 m).
+- **Roads**: `Al Khaleej Street` (`شارع الخليج`, primary/secondary) runs SW–NE and feeds the park roundabout; inside the park only `service`/`unclassified` roads + footways; `Corniche Road Al Mamzar` (Sharjah) lies on the far east side beyond the frame. No public road crosses the beach.
+- **Frame chosen for the map** (matches old card aspect ≈ 800×640): 1400 m × 1120 m centred `25.3190, 55.3498` → lat `25.31393–25.32407`, lon `55.34284–55.35676`, equal metres-per-unit with cos(lat) correction (`KX = 111320·cos(25.319°) ≈ 100 630 m/°`, `KY = 110 540 m/°`). The pin is at ≈ (575, 201) in an 800×640 viewBox. (Exact numbers are produced by the generator; do not hand-edit coordinates.)
+
+**Map design intent**: illustrated but true-to-geography — east-facing Sadaf Beach with the pin at the waterline, real park/beach/lagoon/roads/parking shapes, marked car entrance + parking + a short dashed walking route to the pin, compass pointing up (north is up; no RTL mirroring of geography), labels EN/AR, caption “Map data © OpenStreetMap contributors”, plus the existing Google Maps + copy-coordinates actions.
+
 ## 6. Progress log (newest at the bottom)
 
 - **2026-12-30 (start of task)** — baseline tagged by commit `5ac92ca`; copied QA scripts into `scripts/qa/`; wrote this file. No site content changed yet.
+- **2026-12-30 (research)** — `tools.generate_image` retried once → still fails with empty balance; **decision: hand-author all new SVG art** (hero, story poster, community morning, CTA panorama, khatam pattern tile). Downloaded OSM tiles + Overpass geometry for Al Mamzar; findings recorded in §5b (beach is east-facing). Next: copy/identity rewrite, then art, then map generator.
