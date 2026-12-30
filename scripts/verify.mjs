@@ -164,10 +164,9 @@ const required = [
   "25.318781", "55.35075", "wa.me/971569431688", "instagram.com/tsf_dxb/",
   "Sadaf Beach", "Al Mamzar", "5:45", "6:00", "Team Supboard Forever",
   "assets/logo/tsf-dxb-logo.png", "assets/images/og-cover.jpg",
-  // identity & welcome (Muslim first, Arab heritage, open door)
-  "Rooted in faith,", "Muslim first.", "Arab to the core.",
-  "Nobody here is a guest.", "Many of our brothers are not Muslim.",
-  "Muslim or not, Arab or not",
+  // identity & welcome (good manners, open door)
+  "Good manners,", "Good manners first.", "Open to everyone.",
+  "Nobody here is a guest.",
   // real map
   'id="mapTitle"', 'id="mapDesc"', "OpenStreetMap contributors",
   "<!-- MAP:START -->", "<!-- MAP:END -->",

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="ctaArtTitle ctaArtDesc">
   <title id="ctaArtTitle">The flotilla at first light</title>
-  <desc id="ctaArtDesc">Screen-print panorama: a flotilla of paddlers on boards and kayaks crosses the water toward a rising sun, with a mosque skyline, minarets and a crescent moon on the horizon.</desc>
+  <desc id="ctaArtDesc">Screen-print panorama: a flotilla of paddlers on boards and kayaks crosses the water toward a rising sun, with wind towers and dhows on the horizon.</desc>
   <defs>
     <linearGradient id="pnSky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="580">
       <stop offset="0" stop-color="#03121A"/><stop offset=".28" stop-color="#07242F"/><stop offset=".5" stop-color="#10404B"/><stop offset=".68" stop-color="#3E5A60"/><stop offset=".82" stop-color="#A2584F"/><stop offset=".93" stop-color="#E57D53"/><stop offset="1" stop-color="#FFB765"/>
@@ -66,7 +66,7 @@
     <path d="M880 250q11-13 22 0q11-13 22 0"/><path d="M950 214q9-11 18 0q9-11 18 0"/><path d="M1040 270q8-9 16 0q8-9 16 0"/><path d="M1500 250q10-12 20 0q10-12 20 0"/><path d="M1548 286q7-8 14 0q7-8 14 0"/>
   </g>
 
-  <!-- skyline: grand mosque, minarets, wind towers, palms -->
+  <!-- skyline: wind towers, palms, dhows -->
   <g fill="#07202A">
     <rect x="0" y="554" width="1600" height="7"/>
     <rect x="560" y="512" width="280" height="50"/>

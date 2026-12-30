@@ -1127,7 +1127,7 @@ html[dir="rtl"] .hero__shade {
 .ticker__track {
   display: flex;
   width: max-content;
-  animation: tickerMove 44s linear infinite;
+  animation: tickerMove 30s linear infinite;
   will-change: transform;
 }
 
@@ -3109,6 +3109,7 @@ html[dir="rtl"] .cta__shade {
 .js [data-reveal] {
   opacity: 0;
   translate: 0 28px;
+  transform: scale(0.8) rotateX(10deg);
   transition:
     opacity 0.9s var(--ease-out) var(--reveal-delay, 0s),
     translate 0.9s var(--ease-out) var(--reveal-delay, 0s),
@@ -3127,6 +3128,7 @@ html[dir="rtl"] .cta__shade {
 .js [data-reveal].is-visible {
   opacity: 1;
   translate: 0 0;
+  transform: scale(1) rotateX(0);
 }
 
 .js [data-reveal][data-delay="1"] {

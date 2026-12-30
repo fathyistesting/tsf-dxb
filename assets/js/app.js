@@ -21,10 +21,10 @@
   /* ---------- Copy ---------- */
   var STRINGS = {
     en: {
-      title: "TSF DXB — Rooted in faith, risen from the sea | Muslim & Arab paddle club, Dubai",
-      desc: "A Muslim, Arab paddle and kayak brotherhood at Sadaf Beach, Al Mamzar, Dubai — with a door wide open to everyone. Free sunrise paddles every Saturday and Sunday at 6 AM. Our own boards and kayaks provided — no fees, no booking.",
-      ogTitle: "TSF DXB — Rooted in faith, risen from the sea",
-      ogDesc: "A Muslim, Arab brotherhood of the sea — and everyone is welcome in it. Free sunrise paddle and kayak every Saturday and Sunday at 6 AM, Sadaf Beach, Al Mamzar, Dubai. Our boards, all levels, no fees.",
+      title: "TSF DXB — Rooted in good manners, risen from the sea | Everyone welcome, Dubai",
+      desc: "A paddle and kayak brotherhood at Sadaf Beach, Al Mamzar, Dubai — with a door wide open to everyone. Free sunrise paddles every Saturday and Sunday at 6 AM. Our own boards and kayaks provided — no fees, no booking.",
+      ogTitle: "TSF DXB — Rooted in good manners, risen from the sea",
+      ogDesc: "A brotherhood of the sea — and everyone is welcome in it. Free sunrise paddle and kayak every Saturday and Sunday at 6 AM, Sadaf Beach, Al Mamzar, Dubai. Our boards, all levels, no fees.",
       everyWeekend: "Every weekend",
       inPrefix: "in ",
       days: "d",
@@ -44,10 +44,10 @@
       icsAlarm: "TSF DXB sunrise paddle starts in 45 minutes — see you at Sadaf Beach!"
     },
     ar: {
-      title: "TSF DXB — جذورنا الإيمان، والبحر أصلنا | نادٍ للتجديف للمسلمين والعرب في دبي",
-      desc: "أخوّة مسلمة عربية للتجديف والكاياك في شاطئ الصدف بالممزر، دبي — وبابها مفتوح للجميع. تجديف مجاني عند الشروق كل سبت وأحد في السادسة صباحاً. ألواحنا وكاياكنا متوفرة — بلا رسوم ولا حجوزات.",
-      ogTitle: "TSF DXB — جذورنا الإيمان، والبحر أصلنا",
-      ogDesc: "أخوّة مسلمة عربية على البحر — والجميع أهلٌ فيها. تجديف وكاياك مجاني كل سبت وأحد في السادسة صباحاً، شاطئ الصدف، الممزر، دبي. ألواحنا متوفرة، ولكل المستويات، وبلا رسوم.",
+      title: "TSF DXB — جذورنا حسن الخلق، والبحر أصلنا | الجميع مرحب بهم في دبي",
+      desc: "أخوّة للتجديف والكاياك في شاطئ الصدف بالممزر، دبي — وبابها مفتوح للجميع. تجديف مجاني عند الشروق كل سبت وأحد في السادسة صباحاً. ألواحنا وكاياكنا متوفرة — بلا رسوم ولا حجوزات.",
+      ogTitle: "TSF DXB — جذورنا حسن الخلق، والبحر أصلنا",
+      ogDesc: "أخوّة على البحر — والجميع أهلٌ فيها. تجديف وكاياك مجاني كل سبت وأحد في السادسة صباحاً، شاطئ الصدف، الممزر، دبي. ألواحنا متوفرة، ولكل المستويات، وبلا رسوم.",
       everyWeekend: "كل نهاية أسبوع",
       inPrefix: "بعد ",
       days: "يوم",

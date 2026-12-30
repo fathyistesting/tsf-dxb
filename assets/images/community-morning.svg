@@ -92,7 +92,7 @@
   <g fill="none" stroke="#0A2A33" stroke-width="3.2" stroke-linecap="round">
     <path d="M214 300q11-13 22 0q11-13 22 0"/><path d="M272 268q8-10 16 0q8-10 16 0"/><path d="M744 246q10-12 20 0q10-12 20 0"/><path d="M790 276q7-8 14 0q7-8 14 0"/>
   </g>
-  <!-- horizon: mosque, palms, dhow -->
+  <!-- horizon: wind towers, palms, dhow -->
   <g fill="#F6D7AE" opacity=".9">
     <rect x="0" y="588" width="1000" height="6"/>
   </g>
